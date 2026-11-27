@@ -31,6 +31,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         changeFrequency: "weekly",
         priority: 0.8,
       });
+      routes.push({
+        url: `${SITE_URL}${app.windowsPage}/privacy`,
+        changeFrequency: "monthly",
+        priority: 0.6,
+      });
     }
     return routes;
   });

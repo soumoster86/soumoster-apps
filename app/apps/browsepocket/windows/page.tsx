@@ -71,6 +71,9 @@ export default async function BrowsePocketWindowsPage() {
             <a href="#privacy-facts-title" className="text-primary underline-offset-4 hover:underline">
               Privacy at a glance
             </a>
+            <Link href={`${PATH}/privacy`} className="text-primary underline-offset-4 hover:underline">
+              Privacy policy
+            </Link>
           </div>
           <div className={`mt-10 ${FRAME}`}>
             <Image src={app.hero.src} alt={app.hero.alt} {...SHOT} priority className="h-auto w-full" sizes="(min-width: 1280px) 1216px, 100vw" />

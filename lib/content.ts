@@ -150,3 +150,11 @@ export async function getWindowsApp(slug: string): Promise<WindowsAppContent> {
   }
   return { ...parsed.data, bodyHtml: await renderMarkdown(content) };
 }
+
+export async function getWindowsPolicy(slug: string): Promise<PolicyContent> {
+  const relative = `content/windows/${slug}/privacy.md`;
+  const { data, content } = matter(fs.readFileSync(path.join(process.cwd(), "content", "windows", slug, "privacy.md"), "utf8"));
+  const parsed = policySchema.safeParse(data);
+  if (!parsed.success) fail(relative, "missing an updated date");
+  return { updated: parsed.data.updated, html: await renderMarkdown(content) };
+}
