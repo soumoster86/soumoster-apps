@@ -3,7 +3,7 @@ import "server-only";
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { appSchema, pageSchema, policySchema, type AppRecord } from "@/lib/schema";
+import { appSchema, pageSchema, policySchema, windowsAppSchema, type AppRecord, type WindowsAppRecord } from "@/lib/schema";
 import { renderMarkdown } from "@/lib/markdown";
 
 const appsDir = path.join(process.cwd(), "content", "apps");
@@ -132,4 +132,21 @@ export async function getPage(name: "about" | "support" | "privacy"): Promise<Pa
     ...parsed.data,
     html: await renderMarkdown(content),
   };
+}
+
+export interface WindowsAppContent extends WindowsAppRecord {
+  bodyHtml: string;
+}
+
+export async function getWindowsApp(slug: string): Promise<WindowsAppContent> {
+  const file = path.join(process.cwd(), "content", "windows", `${slug}.mdx`);
+  const { data, content } = matter(fs.readFileSync(file, "utf8"));
+  const parsed = windowsAppSchema.safeParse(data);
+  if (!parsed.success) {
+    fail(`content/windows/${slug}.mdx`, parsed.error.issues.map((issue) => `${issue.path.join(".")}: ${issue.message}`).join("; "));
+  }
+  for (const image of [parsed.data.hero, ...parsed.data.screenshots]) {
+    if (!fs.existsSync(publicFile(image.src))) fail(`content/windows/${slug}.mdx`, `image not found at public${image.src}`);
+  }
+  return { ...parsed.data, bodyHtml: await renderMarkdown(content) };
 }

@@ -25,6 +25,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         priority: 0.6,
       });
     }
+    if (app.windowsPage) {
+      routes.push({
+        url: `${SITE_URL}${app.windowsPage}`,
+        changeFrequency: "weekly",
+        priority: 0.8,
+      });
+    }
     return routes;
   });
 

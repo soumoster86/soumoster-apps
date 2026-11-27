@@ -64,6 +64,8 @@ export const appSchema = z
     privacyPolicy: z.string().optional(),
     released: z.string().nullable().optional(),
     faqs: z.array(faqSchema).default([]),
+    // The app's Windows edition has its own page (content/windows/<slug>.mdx).
+    windowsPage: z.string().regex(/^\/[a-z0-9/-]+$/).optional(),
   })
   .superRefine((app, ctx) => {
     if (app.status === "coming-soon") return;
@@ -108,6 +110,26 @@ export const appSchema = z
   });
 
 export type AppRecord = z.output<typeof appSchema>;
+
+const imageSchema = z.object({ src: z.string().min(1), alt: z.string().min(1) });
+
+/** A Windows edition's page: desktop screenshots and facts instead of the phone catalogue's fields. */
+export const windowsAppSchema = z.object({
+  name: z.string().min(1),
+  tagline: z.string().min(1),
+  status: z.enum(STATUS_VALUES),
+  version: z.string().min(1),
+  requirements: z.string().min(1),
+  accent: accentSchema,
+  highlights: z.array(z.string().min(1)).min(2),
+  features: z.array(featureSchema).length(6),
+  hero: imageSchema,
+  screenshots: z.array(imageSchema.extend({ caption: z.string().min(1) })).min(1),
+  facts: z.array(z.object({ label: z.string().min(1), value: z.string().min(1) })).min(1),
+  faqs: z.array(faqSchema).min(1),
+});
+
+export type WindowsAppRecord = z.output<typeof windowsAppSchema>;
 
 export const pageSchema = z.object({
   title: z.string().min(1),

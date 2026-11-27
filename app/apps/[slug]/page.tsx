@@ -84,6 +84,11 @@ export default async function AppDetailPage({ params }: { params: Promise<{ slug
                   Privacy policy
                 </Link>
               ) : null}
+              {app.windowsPage ? (
+                <Link href={app.windowsPage} className="text-sm font-semibold text-primary underline-offset-4 hover:underline">
+                  {app.name} for Windows
+                </Link>
+              ) : null}
             </div>
           </div>
           <div className="mx-auto" aria-hidden="true">
