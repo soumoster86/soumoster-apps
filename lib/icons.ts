@@ -6,6 +6,7 @@ import {
   BookOpen,
   Box,
   Calculator,
+  CalendarDays,
   Captions,
   Files,
   FileText,
@@ -20,6 +21,7 @@ import {
   ListMusic,
   Lock,
   MessageSquare,
+  Moon,
   PieChart,
   PenLine,
   QrCode,
@@ -27,12 +29,14 @@ import {
   ScanLine,
   Shield,
   SlidersHorizontal,
+  Smartphone,
   Sparkles,
   Tag,
   Trash2,
   VenetianMask,
   Wallet,
   WifiOff,
+  Zap,
   type LucideIcon,
 } from "lucide-react";
 
@@ -72,6 +76,10 @@ export const FEATURE_ICONS = {
   mask: VenetianMask,
   tabs: Layers,
   reader: BookOpen,
+  calendar: CalendarDays,
+  phone: Smartphone,
+  moon: Moon,
+  quick: Zap,
 } as const satisfies Record<string, LucideIcon>;
 
 export type FeatureIconName = keyof typeof FEATURE_ICONS;
