@@ -27,6 +27,7 @@ import {
   QrCode,
   Ruler,
   ScanLine,
+  Search,
   Shield,
   SlidersHorizontal,
   Smartphone,
@@ -80,6 +81,7 @@ export const FEATURE_ICONS = {
   phone: Smartphone,
   moon: Moon,
   quick: Zap,
+  search: Search,
 } as const satisfies Record<string, LucideIcon>;
 
 export type FeatureIconName = keyof typeof FEATURE_ICONS;
