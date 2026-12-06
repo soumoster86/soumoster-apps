@@ -5,7 +5,7 @@ import { getApps } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "All apps",
-  description: "Every SouMoster Pocket app: documents, media, notes, money, files, everyday tools, the web, your calendar, your cards and an AI that runs on the phone, with no account and no ads.",
+  description: "Every SouMoster Pocket app: documents, media, photos, notes, money, files, everyday tools, the web, your calendar, your cards and an AI that runs on the phone, with no account and no ads.",
   alternates: { canonical: "/apps" },
 };
 

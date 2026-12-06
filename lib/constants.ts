@@ -6,7 +6,7 @@ export const PLAY_DEVELOPER_URL =
 export const SUPPORT_EMAIL = "soumoster@gmail.com";
 
 export const SITE_DESCRIPTION =
-  "Android tools from SouMoster. ScanPocket, PlayPocket, NotesPocket, ReadPocket, ExpensePocket, FilePocket, ToolsPocket, BrowsePocket, CalendarPocket, CardsPocket and AIPocket — no account and no ads.";
+  "Android tools from SouMoster. ScanPocket, PlayPocket, PhotoPocket, NotesPocket, ReadPocket, ExpensePocket, FilePocket, ToolsPocket, BrowsePocket, CalendarPocket, CardsPocket and AIPocket — no account and no ads.";
 
 export const HERO_EYEBROW = "SouMoster Apps";
 export const HERO_HEADLINE = "Small apps. Big pockets.";

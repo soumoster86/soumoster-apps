@@ -1,0 +1,75 @@
+---
+slug: photopocket
+name: PhotoPocket
+tagline: Your photos, fast, private and offline
+job: Browse, edit and protect photos
+category: Media
+status: in-development
+order: 12
+spotlight: true
+accent:
+  light: "#00639B"
+  dark: "#8ACEFF"
+icon: /apps/photopocket/icon.svg
+package: com.photopocket
+version: 0.1.0
+minAndroid: "8.0"
+playUrl: null
+testUrl: null
+highlights:
+  - Non-destructive editor & crop
+  - EXIF scrubber & vault
+features:
+  - icon: image
+    title: Fast gallery & animated GIFs
+    body: Scroll tens of thousands of photos, RAW files, videos, burst stacks and animated GIFs with date scrubbing and pinch-to-scale columns.
+  - icon: sliders
+    title: Non-destructive edits & crop
+    body: Tune 11 light and colour controls, apply film presets, drag free or aspect-locked crops, and export clean JPEG or WebP copies without altering originals.
+  - icon: shield
+    title: EXIF Privacy Share
+    body: Strip GPS coordinates, camera serials and exact timestamps losslessly before sending a photo, with a quick option for approximate dates.
+  - icon: lock
+    title: Encrypted Vault & App Lock
+    body: Move private shots into AES-256-GCM storage decoded strictly in memory with zero disk cache leaks, backed by optional PIN or biometric lock.
+  - icon: search
+    title: Offline search & cleanup
+    body: Search across offline city names, recognised page text, cameras and scenes indexed on your phone, and review duplicates, bursts and blurry shots.
+  - icon: ai
+    title: Optional AI, with your own key
+    body: Add an OpenAI API key to describe photos or search in natural language; off until you enable it and confirm each EXIF-free resized preview.
+screenshots:
+  - src: /apps/photopocket/screens/timeline.webp
+    alt: PhotoPocket Timeline grid grouping photos by date with fast scroll and column scaling
+  - src: /apps/photopocket/screens/albums.webp
+    alt: PhotoPocket Albums screen showing Recently Added, Favorites, Screenshots, RAW, Videos and device folders
+  - src: /apps/photopocket/screens/viewer.webp
+    alt: PhotoPocket Darkroom Viewer showing a full-screen photo with EXIF histogram and quick privacy tools
+  - src: /apps/photopocket/screens/editor.webp
+    alt: PhotoPocket non-destructive Editor with live filters, adjustment sliders and crop framing
+privacy:
+  account: false
+  ads: false
+  internet: true
+  storage: On this phone only
+  export: Clean JPEG or WebP copies, EXIF-scrubbed shares, or encrypted .photopocket backups
+privacyPolicy: ./photopocket/privacy.md
+released: null
+faqs:
+  - q: Why does PhotoPocket ask for All files access?
+    a: Full Mode lets PhotoPocket browse every folder directly, respect or toggle .nomedia files, and move originals cleanly into the Private Vault or Trash. If you prefer, decline it and use Reduced Mode with Android's media access or selected folders instead.
+  - q: Does PhotoPocket overwrite my original photos when I edit or crop?
+    a: Never. Adjustments, presets and crops save as a lightweight non-destructive recipe. Originals keep their exact file bytes and SHA-256 hash until you explicitly export a separate copy.
+  - q: How does Privacy Share remove metadata?
+    a: Before handing a photo to Android's share sheet, EXIF scrubbing removes GPS location, device identifiers and camera tags losslessly for JPEGs—or bakes clean pixels for edited copies.
+  - q: Why does it have the internet permission?
+    a: Only for the optional OpenAI Vision actions you switch on yourself in Settings with your own API key. PhotoPocket has no ads, no analytics and no SouMoster server.
+  - q: Can I back up my albums, edit recipes and Vault?
+    a: Yes. You can export an AES-256-GCM encrypted `.photopocket` archive holding metadata, tags, EditRecipes and preferences—plus your Private Vault or chosen albums if you include them.
+---
+
+PhotoPocket is a fast, offline-first gallery, non-destructive darkroom editor, EXIF privacy scrubber and encrypted vault built for Android. Scroll by date, explore smart collections like Recently Added, Favorites, Screenshots, RAW and Videos, or switch between two and five columns with a pinch.
+
+Your photos, albums, edit recipes, on-device city places and ML search index stay on your phone. There is no SouMoster account and no ads. Videos hand off cleanly to PlayPocket, OCR text can go to NotesPocket, and encrypted `.photopocket` archives let you carry your organisation across devices.
+
+The app is still in development, so there is no Play listing on this page yet.
