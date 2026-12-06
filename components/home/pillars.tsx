@@ -1,11 +1,11 @@
 const pillars = [
   {
     title: "Private by default",
-    body: "No SouMoster account. Scans, playlists, notes, the ledger, your files, your readings, your browsing, your private events and your cards stay on the phone.",
+    body: "No SouMoster account. Scans, playlists, notes, the ledger, your files, your readings, your browsing, your private events, your cards and your AI chats stay on the phone.",
   },
   {
     title: "Works offline",
-    body: "Open a PDF, a note or a video without signing in. ExpensePocket reaches a database or OpenAI only when you add your own connection or key, and FilePocket reaches only the network drives you add. ToolsPocket fetches public currency rates, and its AR tool runs on Google's ARCore. BrowsePocket can save pages to read offline. CalendarPocket works out its Panchang on the phone and uses the internet only for optional AI. CardsPocket has no internet permission at all.",
+    body: "Open a PDF, a note or a video without signing in. ExpensePocket reaches a database or OpenAI only when you add your own connection or key, and FilePocket reaches only the network drives you add. ToolsPocket fetches public currency rates, and its AR tool runs on Google's ARCore. BrowsePocket can save pages to read offline. CalendarPocket works out its Panchang on the phone and uses the internet only for optional AI. CardsPocket has no internet permission at all, and AIPocket answers on the phone, in Airplane Mode too.",
   },
   {
     title: "Built to last",
