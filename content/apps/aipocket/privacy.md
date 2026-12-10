@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-06"
+updated: "2026-12-10"
 ---
 
 AIPocket is an Android app by SouMoster that runs open language models on your phone. This is the privacy policy for the app. The website has its own policy.
@@ -14,9 +14,11 @@ A model is a file you choose to download. The download starts only when you tap 
 
 Chat, attached files, tools, voice questions and read aloud use no network.
 
-## Online lookup
+## Online search
 
-Online lookup is off until you switch it on for one question, and it turns itself off after that question. The app writes a short search from your question alone, with emails, links, long numbers and key-like text removed, and shows it to you. It is sent only when you tap Search, and nothing else leaves the phone: no chat history, file text, name or device identifier.
+Online search is on when you install the app, and it uses Wikipedia unless you pick another service. When a question is about something recent or changing, such as news, prices or scores, or when the model cannot answer it, the app searches online by itself. In Settings you can switch off Search automatically, so the app offers a search and waits for your tap, or switch online search off altogether. The globe button searches for the one question you send next.
+
+What is sent is a short search line made from your question, with emails, links, long numbers and key-like text removed. For a short follow-up such as "and the runner-up?", the chat's title is added so the search makes sense. The app shows the search line while it searches. Nothing else leaves the phone: no chat history, file text, name or device identifier.
 
 The search goes to the service you picked in Settings: Wikipedia, a SearXNG server of your own, Brave or Tavily. Brave and Tavily need a key of your own, which the app keeps encrypted with the Android Keystore and leaves out of backups. The app then fetches a few of the pages found and reads them on the phone to write the answer. Those services and sites see your internet address and the search, and handle them under their own privacy policies.
 
@@ -40,7 +42,7 @@ Report response saves a note about an answer on your phone. Write e-mail opens y
 
 ## Permissions
 
-AIPocket asks to use the internet and check the network state, for model downloads and the lookup you switch on. It asks to show notifications and run a short foreground service while a model downloads. It asks for the microphone only when you use voice input. It asks for no contacts, location, camera or storage permission.
+AIPocket asks to use the internet and check the network state, for model downloads and online search. It asks to show notifications and run a short foreground service while a model downloads. It asks for the microphone only when you use voice input. It asks for no contacts, location, camera or storage permission.
 
 ## Backups and deleting your data
 

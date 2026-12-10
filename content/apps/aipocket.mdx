@@ -12,7 +12,7 @@ accent:
   dark: "#E2B6FF"
 icon: /apps/aipocket/icon.svg
 package: com.aipocket
-version: 0.6.4
+version: 0.6.9
 minAndroid: "10"
 playUrl: null
 testUrl: null
@@ -22,7 +22,7 @@ highlights:
 features:
   - icon: offline
     title: Runs on your phone
-    body: Open models such as Gemma 4 answer on the phone itself, in Airplane Mode too. Choose from six models, from a 0.3 GB Qwen3 for older phones to Gemma 4 E4B, or add your own, with a fit meter for your phone's memory. Chat, documents and tools never touch the network, and there is no account.
+    body: Open models such as Gemma 4 answer on the phone itself, in Airplane Mode too. Choose from nine models, from a 0.3 GB Qwen3 for older phones to Gemma 4 E4B and Phi-4 mini, or add your own, with a fit meter for your phone's memory. AIPocket works best with Gemma. Chat, documents and tools never touch the network, and there is no account.
   - icon: text
     title: Ask about your files
     body: Attach PDFs, text, web pages and photos to a chat. Answers point to the page they came from, and a photo is read by the model or by text recognition on the phone. Save documents to a library to attach them to any chat in one tap, and record a clip to ask about on a model that hears audio.
@@ -30,8 +30,8 @@ features:
     title: Tools for everyday writing
     body: Cards for summarising, explaining simply, rewriting, proofreading, translating, replying and to-dos, plus flashcards you can study and your own cards. Select text in any app and choose Ask AIPocket, and export any chat as Markdown.
   - icon: search
-    title: Look it up when you choose
-    body: Switch on Look online for one question. You see the search, can edit it, and it is sent only when you tap Search. Answers name their sources.
+    title: Searches when it needs to
+    body: Ask about news, prices, scores or anything that may have changed, and AIPocket searches online first and answers from the pages it reads, naming its sources. Only a short search line leaves the phone. Use Wikipedia, your own SearXNG server, Brave or Tavily, have it ask before each search, or switch search off.
   - icon: lock
     title: Locked, and private when you need it
     body: Lock the app with a PIN. Incognito chats are never saved and are hidden from screenshots, answers can be read aloud with the phone's own voice, and one password-protected file backs up your chats.
@@ -57,9 +57,9 @@ privacyPolicy: ./aipocket/privacy.md
 released: null
 faqs:
   - q: Does AIPocket need an account or the internet?
-    a: No account, no ads and no analytics. The internet is used only to download a model you choose, and for an online lookup you switch on for one question. Chat, files, tools and voice work offline.
+    a: No account, no ads and no analytics. The internet is used to download a model you choose and for online search. Search is on from the start. When a question needs current facts, a short search line goes to the service you picked, Wikipedia unless you change it. Switch off Search automatically to be asked first, or switch online search off so only model downloads go online. Chat, files, tools and voice work offline.
   - q: Which models can it run?
-    a: Gemma 4 E2B (about 2.6 GB) and E4B (about 3.7 GB), Qwen3.5 4B and 0.8B, Qwen2.5 1.5B and Qwen3 0.6B (about 0.3 GB), all from Hugging Face, or any compatible .litertlm file you add from a link or from your phone. A model is a download you start yourself.
+    a: Gemma 4 E2B (about 2.6 GB) and E4B (about 3.7 GB), Phi-4 mini (about 3.9 GB), Qwen3.5 4B, Ministral 3 3B, Qwen2.5 1.5B, LFM2.5 1.2B, Qwen3.5 0.8B and Qwen3 0.6B (about 0.3 GB), all from Hugging Face, or any compatible .litertlm file you add from a link or from your phone. A model is a download you start yourself, and one with its own licence, such as LFM2.5, asks you to accept it first. AIPocket works best with Gemma; other models can give shorter or less reliable answers.
   - q: How much memory does my phone need?
     a: It depends on the model, from about 1.8 GB for Qwen3 0.6B and 4.5 GB for Gemma 4 E2B up to about 6.5 GB for Gemma 4 E4B. The Models tab shows how well each one fits your phone before you download it.
   - q: Can an answer be wrong?
