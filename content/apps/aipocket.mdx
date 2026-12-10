@@ -12,7 +12,7 @@ accent:
   dark: "#E2B6FF"
 icon: /apps/aipocket/icon.svg
 package: com.aipocket
-version: 0.2.0
+version: 0.6.4
 minAndroid: "10"
 playUrl: null
 testUrl: null
@@ -22,22 +22,22 @@ highlights:
 features:
   - icon: offline
     title: Runs on your phone
-    body: Open models such as Gemma 4 answer on the phone itself, in Airplane Mode too. Chat, documents and tools never touch the network, and there is no account.
+    body: Open models such as Gemma 4 answer on the phone itself, in Airplane Mode too. Choose from six models, from a 0.3 GB Qwen3 for older phones to Gemma 4 E4B, or add your own, with a fit meter for your phone's memory. Chat, documents and tools never touch the network, and there is no account.
   - icon: text
     title: Ask about your files
-    body: Attach PDFs, text, web pages and photos to a chat. Answers point to the page they came from, and a photo is read by the model or by text recognition on the phone.
+    body: Attach PDFs, text, web pages and photos to a chat. Answers point to the page they came from, and a photo is read by the model or by text recognition on the phone. Save documents to a library to attach them to any chat in one tap, and record a clip to ask about on a model that hears audio.
   - icon: quick
     title: Tools for everyday writing
-    body: Cards for summarising, explaining simply, rewriting, proofreading, translating, replying and to-dos, plus your own. Select text in any app and choose Ask AIPocket.
+    body: Cards for summarising, explaining simply, rewriting, proofreading, translating, replying and to-dos, plus flashcards you can study and your own cards. Select text in any app and choose Ask AIPocket, and export any chat as Markdown.
   - icon: search
     title: Look it up when you choose
     body: Switch on Look online for one question. You see the search, can edit it, and it is sent only when you tap Search. Answers name their sources.
   - icon: lock
     title: Locked, and private when you need it
-    body: Lock the app with a PIN. Incognito chats are never saved and are hidden from screenshots, and answers can be read aloud with the phone's own voice.
-  - icon: backup
-    title: Models and backups you control
-    body: The app suggests the model that fits your phone's memory, or add one from a link or a file. Back up your chats to one password-protected file.
+    body: Lock the app with a PIN. Incognito chats are never saved and are hidden from screenshots, answers can be read aloud with the phone's own voice, and one password-protected file backs up your chats.
+  - icon: ai
+    title: Offline AI for the other Pocket apps
+    body: NotesPocket, ReadPocket, ScanPocket, FeedPocket, PhotoPocket, CalendarPocket and more can use AIPocket as their AI, so their summaries and answers run on your phone with no key and no connection. Each app has an On this phone option in its AI settings.
 screenshots:
   - src: /apps/aipocket/screens/welcome.webp
     alt: The AIPocket welcome page, an AI that lives in your pocket, runs on this phone, works offline and is yours to lock
@@ -59,11 +59,13 @@ faqs:
   - q: Does AIPocket need an account or the internet?
     a: No account, no ads and no analytics. The internet is used only to download a model you choose, and for an online lookup you switch on for one question. Chat, files, tools and voice work offline.
   - q: Which models can it run?
-    a: Gemma 4 E2B (about 2.6 GB) and E4B (about 3.7 GB) from Hugging Face, or any compatible .litertlm file you add from a link or from your phone. A model is a download you start yourself.
+    a: Gemma 4 E2B (about 2.6 GB) and E4B (about 3.7 GB), Qwen3.5 4B and 0.8B, Qwen2.5 1.5B and Qwen3 0.6B (about 0.3 GB), all from Hugging Face, or any compatible .litertlm file you add from a link or from your phone. A model is a download you start yourself.
   - q: How much memory does my phone need?
-    a: The small model wants about 4.5 GB of free memory and the larger one about 6.5 GB. The Models tab shows how well each one fits your phone before you download it.
+    a: It depends on the model, from about 1.8 GB for Qwen3 0.6B and 4.5 GB for Gemma 4 E2B up to about 6.5 GB for Gemma 4 E4B. The Models tab shows how well each one fits your phone before you download it.
   - q: Can an answer be wrong?
     a: Yes. Language models make mistakes, so check anything important. Answers that use a file name the page, and Report response in the answer menu saves a note on your phone.
+  - q: Can my other Pocket apps use AIPocket?
+    a: Yes. Install AIPocket, download a model, and choose On this phone (AIPocket) in the AI settings of apps such as NotesPocket, ReadPocket or CalendarPocket. Only the text for that one action goes to AIPocket on the same phone, and it never touches the network. Apps built with a different signing key cannot connect.
   - q: What if I forget my PIN?
     a: Nobody can reset it. There is no account to recover it from, so the way back is clearing the app's data, which removes your chats unless you have a backup file.
 ---
