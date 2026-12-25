@@ -18,9 +18,23 @@ Chat, attached files, tools, voice questions and read aloud use no network.
 
 Online search is on when you install the app, and it uses Wikipedia unless you pick another service. When a question is about something recent or changing, such as news, prices or scores, or when the model cannot answer it, the app searches online by itself. In Settings you can switch off Search automatically, so the app offers a search and waits for your tap, or switch online search off altogether. The globe button searches for the one question you send next.
 
-What is sent is a short search line made from your question, with emails, links, long numbers and key-like text removed. For a short follow-up such as "and the runner-up?", the chat's title is added so the search makes sense. The app shows the search line while it searches. Nothing else leaves the phone: no chat history, file text, name or device identifier.
+What is sent is a short search line made from your question, with emails, links, long numbers and key-like text removed. For a short follow-up such as "and the runner-up?", the chat's title is added so the search makes sense. The app shows the search line while it searches. No chat history, file text, name or device identifier is sent.
 
 The search goes to the service you picked in Settings: Wikipedia, a SearXNG server of your own, Brave or Tavily. Brave and Tavily need a key of your own, which the app keeps encrypted with the Android Keystore and leaves out of backups. The app then fetches a few of the pages found and reads them on the phone to write the answer. Those services and sites see your internet address and the search, and handle them under their own privacy policies.
+
+## Weather, exchange rates and news
+
+For a question about the weather, an exchange rate or the news, the app asks a source made for it, with no key:
+
+- **Weather:** Open-Meteo receives the place name in your question, then that place's coordinates. The app does not use your phone's location.
+- **Exchange rates:** Frankfurter receives the two currency codes. The amount of money stays on the phone.
+- **News:** Google News receives the news topic, if there is one, and the country set in your phone's language settings, so the headlines suit where you are.
+
+These follow the same rule as online search: they happen by themselves while Search automatically is on, and otherwise when you tap to search. You can switch off Weather, rates and news in the online search settings, and such questions then go to your search service instead. Each source sees your internet address and what it was asked, under its own privacy policy.
+
+## Research and saved web pages
+
+Research the web makes several short searches for one question and reads more pages than an ordinary search, from the same search service. When you save a web page to your library, by its address or from an answer's sources, the app fetches that page and keeps its text on your phone. The site sees your internet address, as it would for a browser.
 
 ## Files, photos and voice
 
@@ -46,7 +60,7 @@ Report response saves a note about an answer on your phone. Write e-mail opens y
 
 ## Permissions
 
-AIPocket asks to use the internet and check the network state, for model downloads and online search. It asks to show notifications, and runs a foreground service while a model downloads or an answer is being written. A notification tells you when an answer is ready and does not show its text. It asks for the microphone only when you use voice input. It asks for no contacts, location, camera or storage permission.
+AIPocket asks to use the internet and check the network state, for model downloads, online search and saving web pages. It asks to show notifications, and runs a foreground service while a model downloads or an answer is being written. A notification tells you when an answer is ready and does not show its text. It asks for the microphone only when you use voice input. It asks for no contacts, location, camera or storage permission.
 
 ## Backups and deleting your data
 
