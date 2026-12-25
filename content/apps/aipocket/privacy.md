@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-25"
+updated: "2026-12-26"
 ---
 
 AIPocket is an Android app by SouMoster that runs open language models on your phone. This is the privacy policy for the app. The website has its own policy.
@@ -36,9 +36,17 @@ These follow the same rule as online search: they happen by themselves while Sea
 
 Research the web makes several short searches for one question and reads more pages than an ordinary search, from the same search service. When you save a web page to your library, by its address or from an answer's sources, the app fetches that page and keeps its text on your phone. The site sees your internet address, as it would for a browser.
 
+## Topic packs
+
+A topic pack is downloaded only when you tap one in the knowledge library or type a topic and tap Get. The app asks English Wikipedia for those articles and keeps their text on your phone. Wikipedia sees your internet address and the article titles or the topic you typed, under its own privacy policy. Topic packs are offered only while online search is switched on.
+
+## Projects, documents and searching your chats
+
+A project's name and instructions stay on the phone and are included in backups. The document preview of a web page has no network access, cannot read files, and runs its scripts only if you turn them on. Searching your chats by meaning happens on the phone.
+
 ## Files, photos and voice
 
-A file you attach is copied into private storage and read on the phone. Text in a photo or a picture-only PDF is read by text recognition on the phone. A voice question uses the phone's own speech recognition and does not go to a cloud service, and the app asks for the microphone the first time you tap the microphone button. Read aloud uses the voice engine already on the phone.
+A file you attach is copied into private storage and read on the phone. Text in a photo or a picture-only PDF is read by text recognition on the phone. A voice question uses the phone's own speech recognition and does not go to a cloud service, and the app asks for the microphone the first time you tap the microphone button. Voice chat uses the same on-device recognition and voice, and listens only while its window says it is listening. Read aloud uses the voice engine already on the phone.
 
 ## Your profile
 
@@ -60,11 +68,11 @@ Report response saves a note about an answer on your phone. Write e-mail opens y
 
 ## Permissions
 
-AIPocket asks to use the internet and check the network state, for model downloads, online search and saving web pages. It asks to show notifications, and runs a foreground service while a model downloads or an answer is being written. A notification tells you when an answer is ready and does not show its text. It asks for the microphone only when you use voice input. It asks for no contacts, location, camera or storage permission.
+AIPocket asks to use the internet and check the network state, for model downloads, online search, topic packs and saving web pages. It asks to show notifications, and runs a foreground service while a model downloads or an answer is being written. A notification tells you when an answer is ready and does not show its text. It asks for the microphone only when you use voice input. It asks for no contacts, location, camera or storage permission.
 
 ## Backups and deleting your data
 
-A backup is one `.aipocket` file saved where you choose, and you can protect it with a password. It holds your chats, settings and files, and leaves out the model, your profile, your PIN and your lookup keys. Android's cloud backup and device-to-device transfer are turned off for the app.
+A backup is one `.aipocket` file saved where you choose, and you can protect it with a password. It holds your chats, projects, settings and files, and leaves out the model, your profile, your PIN and your lookup keys. Android's cloud backup and device-to-device transfer are turned off for the app.
 
 To remove everything the app keeps, uninstall it or use Android Settings → Apps → AIPocket → Storage → Clear storage. Backup files and anything you shared stay where you saved or sent them until you delete them. SouMoster holds no AIPocket data, so there is nothing to request from us. A forgotten PIN cannot be reset.
 
