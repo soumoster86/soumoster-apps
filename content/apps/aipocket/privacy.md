@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-10"
+updated: "2026-12-25"
 ---
 
 AIPocket is an Android app by SouMoster that runs open language models on your phone. This is the privacy policy for the app. The website has its own policy.
@@ -30,6 +30,10 @@ A file you attach is copied into private storage and read on the phone. Text in 
 
 A name and a photo are optional. They are kept in a folder on the phone, used only for the greeting on the chat list, never put in a prompt, and left out of backups.
 
+## What AIPocket remembers
+
+When you state a fact about yourself, such as where you live, the app may show a Remember button under the answer. The fact is saved only if you tap it. Saved facts stay on the phone, are added to the prompt of your chats along with About you, and are included in backups. You can change or remove them in Settings. Incognito chats never show the button.
+
 ## Locking and incognito chats
 
 App Lock is optional. Its PIN of 4 to 8 digits is stored only as a salted hash, and it is not part of a backup. Incognito chats are never saved to the database and are hidden from screenshots and the recent-apps view. You can also hide the whole app from screenshots.
@@ -42,7 +46,7 @@ Report response saves a note about an answer on your phone. Write e-mail opens y
 
 ## Permissions
 
-AIPocket asks to use the internet and check the network state, for model downloads and online search. It asks to show notifications and run a short foreground service while a model downloads. It asks for the microphone only when you use voice input. It asks for no contacts, location, camera or storage permission.
+AIPocket asks to use the internet and check the network state, for model downloads and online search. It asks to show notifications, and runs a foreground service while a model downloads or an answer is being written. A notification tells you when an answer is ready and does not show its text. It asks for the microphone only when you use voice input. It asks for no contacts, location, camera or storage permission.
 
 ## Backups and deleting your data
 
