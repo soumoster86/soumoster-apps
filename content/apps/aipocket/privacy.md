@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-26"
+updated: "2026-12-27"
 ---
 
 AIPocket is an Android app by SouMoster that runs open language models on your phone. This is the privacy policy for the app. The website has its own policy.
@@ -59,6 +59,12 @@ When you state a fact about yourself, such as where you live, the app may show a
 ## Locking and incognito chats
 
 App Lock is optional. Its PIN of 4 to 8 digits is stored only as a salted hash, and it is not part of a backup. Incognito chats are never saved to the database and are hidden from screenshots and the recent-apps view. You can also hide the whole app from screenshots.
+
+## Answering other Pocket apps
+
+Other Pocket apps, such as NotesPocket or PhotoPocket, can ask AIPocket to answer for them when you choose AIPocket in their AI settings. The app passes the text for that request and, from PhotoPocket, sometimes a small copy of a photo. A model on your phone answers, and the answer goes back to the app that asked. These requests use no network and never start an online search.
+
+AIPocket does not add these requests to your chats or keep them afterwards, and it deletes its temporary copy of a photo once the request ends. Android lets only apps signed by the same developer connect, and AIPocket refuses requests while it is locked. What each app passes is described in its own privacy policy.
 
 ## Pocket actions, reports and other apps
 
