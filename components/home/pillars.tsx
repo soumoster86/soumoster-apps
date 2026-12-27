@@ -5,7 +5,7 @@ const pillars = [
   },
   {
     title: "Works offline",
-    body: "Open a photo, PDF, note or video without signing in. ExpensePocket and PhotoPocket reach a server only when you add your own connection or OpenAI key, and FilePocket reaches only the network drives you add. ToolsPocket fetches public currency rates, and its AR tool runs on Google's ARCore. BrowsePocket can save pages to read offline. CalendarPocket works out its Panchang on the phone, CardsPocket has no internet permission at all, AIPocket answers on the phone in Airplane Mode too, and FeedPocket keeps the stories it has synced to read offline.",
+    body: "Open a photo, PDF, note or video without signing in. ExpensePocket and PhotoPocket reach a server only when you add your own connection or OpenAI key, and FilePocket reaches only the network drives you add, unless you give it an OpenAI key too. ToolsPocket fetches public currency rates, and its AR tool runs on Google's ARCore. BrowsePocket can save pages to read offline. CalendarPocket works out its Panchang on the phone, CardsPocket has no internet permission at all, AIPocket answers on the phone in Airplane Mode too, for itself and for the Pocket apps you connect to it, and FeedPocket keeps the stories it has synced to read offline.",
   },
   {
     title: "Built to last",

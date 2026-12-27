@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-05"
+updated: "2026-12-27"
 ---
 
 FilePocket is an Android app by SouMoster for browsing, opening, moving and cleaning the files on your phone. This is the privacy policy for the app. The website has its own policy.
@@ -10,7 +10,7 @@ If you allow it, FilePocket can read and change the files in your phone's shared
 
 ## What stays on the phone
 
-Your files stay where they are. To search quickly, FilePocket keeps a list of file names, sizes, dates and folders in its private storage, but never what's inside your files. Favourites, recently opened files, your place in each file, thumbnails and preferences are also stored on the device. SouMoster does not offer an account, and the app does not show ads, use analytics or send crash reports. SouMoster never receives your files, their names or your activity. If you use the AI features below, the text involved goes to OpenAI.
+Your files stay where they are. To search quickly, FilePocket keeps a list of file names, sizes, dates and folders in its private storage, but never what's inside your files. Favourites, recently opened files, your place in each file, thumbnails and preferences are also stored on the device. SouMoster does not offer an account, and the app does not show ads, use analytics or send crash reports. SouMoster never receives your files, their names or your activity. If you use the AI features below with your own OpenAI key, the text involved goes to OpenAI.
 
 ## Trash
 
@@ -18,11 +18,18 @@ Files you delete move to a hidden folder on the same storage and are permanently
 
 ## Network drives
 
-The app has the internet permission for network drives you add yourself and for the optional AI features below, and it connects to nothing else. When you copy to or from a drive, your files and login go directly between your phone and the server you chose, over SMB, SFTP, FTP or FTPS. Plain FTP is not encrypted, and FilePocket warns you when you choose it. What happens on your server is up to whoever runs it. Each drive's password is encrypted with a key held in Android's Keystore.
+The app has the internet permission for network drives you add yourself and to reach OpenAI if you choose it for the optional AI features below, and it connects to nothing else. When you copy to or from a drive, your files and login go directly between your phone and the server you chose, over SMB, SFTP, FTP or FTPS. Plain FTP is not encrypted, and FilePocket warns you when you choose it. What happens on your server is up to whoever runs it. Each drive's password is encrypted with a key held in Android's Keystore.
 
 ## AI features
 
-AI features are optional and stay off until you paste your own OpenAI API key in Settings. The key is encrypted on the phone, is sent only to OpenAI, and is left out of Android backups and device-to-device transfer. When you tap Summarise or Explain on an open text file, that file's text and type, such as .csv, go to OpenAI, up to a limit. When you describe a search, only the words you typed go. File names, locations, the search index and your other files do not, and the search itself runs on the phone. Nothing is sent automatically or in the background. The text goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. Usage is billed to your OpenAI account. SouMoster never receives your key or the text. To stop, remove the key in Settings.
+AI features are optional and stay off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key.
+
+When you tap Summarise or Explain on an open text file, that file's text and type, such as .csv, are used, up to a limit. When you describe a search, only the words you typed are used. File names, locations, the search index and your other files are not, and the search itself runs on the phone. Nothing happens automatically or in the background.
+
+- **With AIPocket:** this is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy).
+- **With OpenAI:** this goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. The app asks you to agree the first time. Your key is encrypted on the phone, is sent only to OpenAI, and is left out of Android backups and device-to-device transfer. Usage is billed to your OpenAI account.
+
+SouMoster never receives your key or the text. To stop, set AI to Off in Settings. You can remove a saved key there too.
 
 ## Sharing and other apps
 

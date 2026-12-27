@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-01"
+updated: "2026-12-27"
 ---
 
 ExpensePocket is an Android app by SouMoster for a personal ledger and wealth tracker. This is the privacy policy for the app. The website has its own policy.
@@ -8,7 +8,7 @@ ExpensePocket is an Android app by SouMoster for a personal ledger and wealth tr
 
 Entries, categories, budgets, bill reminders, assets and liabilities are stored in a database on the device. SouMoster does not offer an account, and the app does not show ads.
 
-The app does request the internet permission. It is used only for the two optional features below. Nothing is sent to a server run by SouMoster.
+The app does request the internet permission. It is used only for two optional features below: sync, and AI with your own OpenAI key. Nothing is sent to a server run by SouMoster.
 
 ## Bank messages
 
@@ -20,7 +20,19 @@ If you paste a Neon connection string, ExpensePocket syncs the ledger to that da
 
 ## Questions and insights
 
-A short entry such as "Tea 40" is read on the phone. Filling an entry from a longer sentence, writing the month on Insights, and Ask your data use OpenAI, and only after you paste an API key. The key stays on the phone, is sent only to OpenAI, and is left out of Android cloud backup.
+A short entry such as "Tea 40" is read by the app itself. The AI features are optional and stay off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key. This is what each one uses:
+
+- **Filling an entry from a longer sentence:** the sentence you typed, today's date and the names of your categories.
+- **Insights:** the month's totals and category amounts, compared with earlier months. While AI is on, this happens by itself when you open Insights, unless amounts are hidden.
+- **Monthly summary:** the same kind of totals with your budgets, when you tap Summarise.
+- **Ask your data:** your question, the last few messages of that chat, and your totals by month and by category for each year.
+
+The notes on your entries and your bank messages are not included. Where the rest goes depends on your choice:
+
+- **With AIPocket:** this is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy).
+- **With OpenAI:** this goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. Your key stays on the phone, is sent only to OpenAI, and is left out of Android cloud backup. Usage is billed to your OpenAI account.
+
+SouMoster never receives your key or your numbers. To stop, set AI to Off in Settings.
 
 ## Backup and export
 

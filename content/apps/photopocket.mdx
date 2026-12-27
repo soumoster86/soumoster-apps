@@ -36,8 +36,8 @@ features:
     title: Offline search & cleanup
     body: Search across offline city names, recognised page text, cameras and scenes indexed on your phone, and review duplicates, bursts and blurry shots.
   - icon: ai
-    title: Optional AI, with your own key
-    body: Add an OpenAI API key to describe photos or search in natural language; off until you enable it and confirm each EXIF-free resized preview.
+    title: Optional AI, offline or with your own key
+    body: Describe a photo, ask about it or search in plain words. Run it in AIPocket on the same phone or with your own OpenAI key. Off until you choose, and you see the EXIF-free resized preview before a photo is used.
 screenshots:
   - src: /apps/photopocket/screens/timeline.webp
     alt: PhotoPocket Timeline grid grouping photos by date with fast scroll and column scaling
@@ -51,7 +51,7 @@ privacy:
   account: false
   ads: false
   internet: true
-  storage: On this phone only
+  storage: On this phone, unless you use AI with your own OpenAI key
   export: Clean JPEG or WebP copies, EXIF-scrubbed shares, or encrypted .photopocket backups
 privacyPolicy: ./photopocket/privacy.md
 released: null
@@ -63,7 +63,7 @@ faqs:
   - q: How does Privacy Share remove metadata?
     a: Before handing a photo to Android's share sheet, EXIF scrubbing removes GPS location, device identifiers and camera tags losslessly for JPEGs—or bakes clean pixels for edited copies.
   - q: Why does it have the internet permission?
-    a: Only for the optional OpenAI Vision actions you switch on yourself in Settings with your own API key. PhotoPocket has no ads, no analytics and no SouMoster server.
+    a: Only to reach OpenAI, if you add your own API key in Settings for the optional AI actions. The same actions can run in AIPocket on the same phone instead, with no key and nothing uploaded. PhotoPocket has no ads, no analytics and no SouMoster server.
   - q: Can I back up my albums, edit recipes and Vault?
     a: Yes. You can export an AES-256-GCM encrypted `.photopocket` archive holding metadata, tags, EditRecipes and preferences—plus your Private Vault or chosen albums if you include them.
 ---

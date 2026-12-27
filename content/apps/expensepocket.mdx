@@ -51,7 +51,7 @@ privacy:
   account: false
   ads: false
   internet: true
-  storage: On this phone, unless you add your own database
+  storage: On this phone, unless you add your own database or use AI with your own OpenAI key
   export: A database file you share from the phone
 privacyPolicy: ./expensepocket/privacy.md
 released: null
@@ -63,11 +63,11 @@ faqs:
   - q: Where does sync go?
     a: To the database in the Neon connection string you paste. Sync runs when the app opens and after you leave it with a change. The string stays in the app's private settings and is left out of Android cloud backup.
   - q: Does the assistant see my ledger?
-    a: Only if you add an OpenAI key. That key is used to fill an entry from a sentence, to write the month on Insights, and for Ask your data. The request goes to OpenAI. SouMoster does not receive the key.
+    a: Only if you turn AI on in Settings. Choose AIPocket, which runs on the same phone and needs no key, or add your own OpenAI key. AI can fill an entry from a sentence, write notes on the month when you open Insights, and answer in Ask your data. It works from totals by month and category, never from the notes on your entries or your bank messages. With AIPocket those numbers stay on your phone. With a key they go to OpenAI. SouMoster does not receive the key or the numbers.
 ---
 
 ExpensePocket is a personal ledger and wealth tracker. Income, expenses, investments, budgets, bill reminders and a month's assets stay on the phone.
 
-There is no SouMoster account and there are no ads. A short line such as "Tea 40" is read on the phone. If you paste a Neon connection string, the ledger can sync to that database. If you paste an OpenAI key, you can ask questions about your numbers. Both stay off until you add them.
+There is no SouMoster account and there are no ads. A short line such as "Tea 40" is read on the phone. If you paste a Neon connection string, the ledger can sync to that database. You can also ask questions about your numbers, either in AIPocket on the same phone or with your own OpenAI key. Both stay off until you set them up.
 
 The app is still in development, so there is no Play button on this page yet.

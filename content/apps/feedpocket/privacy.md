@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-08"
+updated: "2026-12-27"
 ---
 
 FeedPocket is an Android app by SouMoster for following websites, blogs, podcasts and channels through their RSS, Atom, RDF and JSON feeds. This is the privacy policy for the app. The website has its own policy.
@@ -24,13 +24,18 @@ Read Aloud uses the text-to-speech voice already on your phone; FeedPocket does 
 
 ## Optional AI
 
-FeedPocket declares the internet permission to fetch feeds. The AI features are off until you add an OpenAI API key of your own in Settings. The key is encrypted with Android Keystore and stays on the phone.
+The AI features are off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key.
 
-When you tap Summarize or ask a question about an article, the article's title and text, and your question, are sent from your phone to OpenAI. For a digest, the app shows you the headlines first and sends them only after you confirm. For a rule draft, only the sentence you type is sent. Requests go directly to OpenAI under its terms and privacy policy. SouMoster never sees your key, the articles or your questions.
+When you tap Summarize or ask a question about an article, the article's title and text are used, up to a limit, along with your question. For a digest, the app first shows you the headlines, their sources and short excerpts, and uses them only after you confirm. For a rule draft, only the sentence you type is used. Nothing happens automatically or in the background.
+
+- **With AIPocket:** this is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy).
+- **With OpenAI:** this goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. Your key is encrypted with Android Keystore, stays on the phone and is sent only to OpenAI. Usage is billed to your OpenAI account.
+
+SouMoster never sees your key, the articles or your questions. To stop, switch off the AI tools in Settings. You can remove a saved key there too.
 
 ## Other Pocket apps
 
-If BrowsePocket, PlayPocket, ReadPocket, NotesPocket or CalendarPocket is installed, FeedPocket can hand a link, an episode, a PDF, your highlights or an article to remember to it when you choose that action. Only the item you chose is passed, through Android's normal sharing.
+If BrowsePocket, PlayPocket, NotesPocket or CalendarPocket is installed, FeedPocket can hand a link, an episode, your highlights or an article to remember to it when you choose that action. Only the item you chose is passed, through Android's normal sharing.
 
 ## App Lock
 

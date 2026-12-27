@@ -1,12 +1,12 @@
 ---
-updated: "2026-11-07"
+updated: "2026-12-27"
 ---
 
 ToolsPocket is an Android app by SouMoster with everyday tools for measuring, calculating, converting and reading your phone's sensors. This is the privacy policy for the app. The website has its own policy.
 
 ## What stays on the phone
 
-Saved readings, the calculator tape, favourites, calibrations, timers, sensor recordings and preferences are all stored on your device. SouMoster does not offer an account, and the app does not show ads, use analytics or send crash reports. SouMoster never receives your data. If you use the AI features below, what each one says it sends goes to OpenAI.
+Saved readings, the calculator tape, favourites, calibrations, timers, sensor recordings and preferences are all stored on your device. SouMoster does not offer an account, and the app does not show ads, use analytics or send crash reports. SouMoster never receives your data. If you use the AI features below with your own OpenAI key, what each one says it uses goes to OpenAI.
 
 ## Camera
 
@@ -36,7 +36,14 @@ ARCore powers the AR tape measure. Google says ARCore collects performance and d
 
 ## AI features
 
-AI features are optional and stay off until you paste your own OpenAI API key in Settings. The key is encrypted on the phone, is sent only to OpenAI, and is left out of Android backups and device-to-device transfer. When you find a tool, describe a sum or ask for a conversion, only the words you typed go, along with the list of tools or units for it to choose from. When you tap Explain with AI on a sensor tool, the tool's name and the number on screen go. Your location, history and other readings do not. Nothing is sent automatically or in the background. It goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. Usage is billed to your OpenAI account. SouMoster never receives your key or the text. To stop, remove the key in Settings.
+AI features are optional and stay off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key.
+
+When you find a tool, describe a sum or ask for a conversion, only the words you typed are used, along with the list of tools or units to choose from. When you tap Explain with AI on a sensor tool, the tool's name and the number on screen are used. Your location, history and other readings are not. Nothing happens automatically or in the background.
+
+- **With AIPocket:** this is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy).
+- **With OpenAI:** this goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. The app asks you to agree the first time. Your key is encrypted on the phone, is sent only to OpenAI, and is left out of Android backups and device-to-device transfer. Usage is billed to your OpenAI account.
+
+SouMoster never receives your key or the text. To stop, set AI to Off in Settings. You can remove a saved key there too.
 
 ## Sharing and other apps
 

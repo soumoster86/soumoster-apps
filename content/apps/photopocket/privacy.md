@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-06"
+updated: "2026-12-27"
 ---
 
 PhotoPocket is an Android app by SouMoster for browsing photos, RAW images, videos and GIFs, editing non-destructively, scrubbing metadata and locking private files in a vault. This is the privacy policy for the app. The website has its own policy.
@@ -34,13 +34,23 @@ Optional whole-app lock protects PhotoPocket with Android biometric/device crede
 
 ## Optional AI features
 
-PhotoPocket declares the internet permission solely for optional AI Vision features, which are **off by default**. If you enter your own OpenAI API key in Settings and explicitly tap **Describe**, **Extract Text**, or **Natural-Language Search**, the key is wrapped with Android Keystore locally and requests go directly from your device to OpenAI's API.
+All AI features are **off by default**. In Settings you choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key. PhotoPocket declares the internet permission solely to reach OpenAI if you choose it.
 
-For image vision actions, PhotoPocket shows a preview and waits for your confirmation before resizing an EXIF-free preview (`<= 1024 px`) and sending only that preview or your search prompt to OpenAI under their terms and privacy policy. SouMoster never sees your API key, images or prompts.
+For a photo, PhotoPocket first shows you an EXIF-free preview, resized to `<= 1024 px`. That preview is used only when you tap **Describe** or **Extract Text** or ask a question about the photo. A question also includes your earlier questions and answers about that photo. **Natural-Language Search** uses no photo. It uses the words you type, along with some of the city names, camera models and scene labels in your library, so your request can be matched to them.
+
+- **With AIPocket:** this is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy). A question also includes text PhotoPocket has already read from the photo.
+- **With OpenAI:** this goes directly from your phone to OpenAI over an encrypted connection, and only when you tap. OpenAI handles it under its own terms and privacy policy. Your key is encrypted with Android Keystore and is sent only to OpenAI. Usage is billed to your OpenAI account.
+
+Two more switches work only with AIPocket, can run in the background, and are off until you turn them on. Neither ever uses OpenAI:
+
+- **Suggest captions:** passes photo previews to AIPocket while the phone is charging and not in use. A caption or tag is added only when you approve it.
+- **Search by meaning:** passes your photos' captions, tags, scene labels, places and recognised text to AIPocket, and later the words you search for, so a search can find related photos.
+
+SouMoster never sees your API key, images or searches. To stop, set the AI mode to Off in Settings.
 
 ## Other Pocket apps and backups
 
-You can optionally hand off videos to PlayPocket, recognised text to NotesPocket, scanned documents to ScanPocket, or folder paths to FilePocket. When you choose one of these actions, only that item is passed to the app you selected under Android's share/view intents.
+You can optionally hand off videos to PlayPocket, photos or recognised text to NotesPocket, recognised text to CalendarPocket, or folder paths to FilePocket. When you choose one of these actions, only that item is passed to the app you selected under Android's share/view intents.
 
 PhotoPocket sets `android:allowBackup="false"` so Android cloud backup does not copy your library index, keys or Vault. You can manually export encrypted `.photopocket` backup archives (AES-256-GCM) to a folder of your choice, containing metadata, albums and edit recipes—and optionally encrypted Vault files or selected albums.
 

@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-14"
+updated: "2026-12-27"
 ---
 
 BrowsePocket is an Android web browser by SouMoster. This is the privacy policy for the app. The website has its own policy.
@@ -44,7 +44,14 @@ Files you download are saved to Downloads/BrowsePocket on your phone. If ReadPoc
 
 ## AI features
 
-AI features are optional and stay off until you paste your own OpenAI API key in Settings. The key is encrypted on the phone, is sent only to OpenAI, and is left out of Android backups and device-to-device transfer. When you tap Summarise page or Ask about this page, the text of that page and its title go, along with your question. Very long pages are cut to their first part. When you tap Explain on selected text, that text and the page's title go. AI is never offered in private tabs, and nothing is sent automatically or in the background. It goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. Usage is billed to your OpenAI account. SouMoster never receives your key or the text. To stop, remove the key in Settings.
+AI features are optional and stay off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key.
+
+When you tap Summarise page or Ask about this page, the text of that page and its title are used, along with your question. Very long pages are cut to their first part. When you tap Explain on selected text, that text and the page's title are used. AI is never offered in private tabs, and nothing happens automatically or in the background.
+
+- **With AIPocket:** this is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy).
+- **With OpenAI:** this goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. The app asks you to agree the first time. Your key is encrypted on the phone, is sent only to OpenAI, and is left out of Android backups and device-to-device transfer. Usage is billed to your OpenAI account.
+
+SouMoster never receives your key or the text. To stop, set AI to Off in Settings. You can remove a saved key there too.
 
 ## Sharing and other apps
 

@@ -1,12 +1,12 @@
 ---
-updated: "2026-11-30"
+updated: "2026-12-27"
 ---
 
 CalendarPocket is an Android app by SouMoster for calendars, reminders, birthdays and festivals. This is the privacy policy for the app. The website has its own policy.
 
 ## What stays on the phone
 
-Your private events, birthdays, reminders, choices about holidays and festivals, and settings are stored on your device. SouMoster does not offer an account, and the app does not show ads, use analytics or send crash reports. SouMoster never receives your data. If you use the AI features below, what each one says it sends goes to OpenAI.
+Your private events, birthdays, reminders, choices about holidays and festivals, and settings are stored on your device. SouMoster does not offer an account, and the app does not show ads, use analytics or send crash reports. SouMoster never receives your data. If you use the AI features below with your own OpenAI key, what each one says it uses goes to OpenAI.
 
 When app lock is on, the database of private events is encrypted with a key kept by the Android Keystore, and widgets and notifications show no titles.
 
@@ -32,13 +32,20 @@ When you share text or a calendar file with CalendarPocket, it is read on the ph
 
 ## AI features
 
-AI features are optional and stay off until you paste your own OpenAI API key in Settings. The key is encrypted on the phone, is sent only to OpenAI, and is left out of Android backups and device-to-device transfer. Nothing is sent automatically or in the background, and the first use asks you to agree.
+AI features are optional and stay off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key.
+
+Nothing happens automatically or in the background. When you tap an AI action, this is what it uses:
 
 - **Quick add and shared text:** the line you typed, or the text that was shared, with today's date, your time zone and the names of your calendars.
-- **Summarise my week:** the times, titles and places of the next seven days' events in the calendars you leave switched on. The app shows these lines before you send them.
-- **Find free time:** only your request, today's date and your time zone. Your calendar is searched on the phone and no events are sent.
+- **Summarise my week:** the times, titles and places of the next seven days' events in the calendars you leave switched on. The app shows these lines before you go ahead.
+- **Find free time:** only your request, today's date and your time zone. Your calendar is searched by the app itself, and no events are included.
 
-Requests go directly from your phone to OpenAI over an encrypted connection, and OpenAI handles them under its own terms and privacy policy. Usage is billed to your OpenAI account. SouMoster never receives your key or the text. To stop, remove the key in Settings.
+Where that goes depends on your choice:
+
+- **With AIPocket:** this is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy).
+- **With OpenAI:** this goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. The app asks you to agree the first time. Your key is encrypted on the phone, is sent only to OpenAI, and is left out of Android backups and device-to-device transfer. Usage is billed to your OpenAI account.
+
+SouMoster never receives your key or the text. To stop, set AI to Off in Settings. You can remove a saved key there too.
 
 ## Sharing and other apps
 
