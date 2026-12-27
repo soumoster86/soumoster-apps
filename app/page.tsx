@@ -2,12 +2,14 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Catalogue } from "@/components/apps/catalogue";
 import { AppTicker } from "@/components/home/app-ticker";
+import { EcosystemTeaser } from "@/components/home/ecosystem-teaser";
 import { Hero } from "@/components/home/hero";
 import { Pillars } from "@/components/home/pillars";
 import { Spotlight } from "@/components/home/spotlight";
 import { TaskFinder } from "@/components/home/task-finder";
 import { Reveal } from "@/components/shared/reveal";
 import { getApps } from "@/lib/content";
+import { countWord } from "@/lib/utils";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -30,7 +32,7 @@ export default async function HomePage() {
             The Pocket family
           </h2>
           <p className="mt-3 max-w-2xl text-muted">
-            Thirteen pocket tools, each with its own accent. Filter by what they hold.
+            {countWord(apps.length)} pocket tools, each with its own accent. Filter by what they hold.
           </p>
           <div className="mt-8">
             <Suspense fallback={<p className="text-muted">Loading the catalogue…</p>}>
@@ -38,6 +40,9 @@ export default async function HomePage() {
             </Suspense>
           </div>
         </section>
+      </Reveal>
+      <Reveal>
+        <EcosystemTeaser apps={apps} />
       </Reveal>
       {spotlight ? (
         <Reveal>

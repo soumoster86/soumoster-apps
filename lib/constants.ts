@@ -18,6 +18,7 @@ export type CategoryFilter = (typeof CATEGORIES)[number];
 export const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/apps", label: "Apps" },
+  { href: "/ecosystem", label: "Ecosystem" },
   { href: "/about", label: "About" },
   { href: "/support", label: "Support" },
   { href: "/privacy", label: "Privacy" },

@@ -26,6 +26,16 @@ export function storeLink(app: AppRecord): { href: string; label: string } | nul
   return null;
 }
 
+const COUNT_WORDS = [
+  "Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten",
+  "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen", "Twenty",
+];
+
+/** A count as a word for running text, or digits past twenty. */
+export function countWord(count: number) {
+  return COUNT_WORDS[count] ?? String(count);
+}
+
 export function formatAndroid(minAndroid: string) {
   return `Android ${minAndroid}+`;
 }

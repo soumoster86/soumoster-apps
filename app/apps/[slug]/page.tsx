@@ -84,6 +84,9 @@ export default async function AppDetailPage({ params }: { params: Promise<{ slug
                   Privacy policy
                 </Link>
               ) : null}
+              <Link href={`/ecosystem#${app.slug}`} className="text-sm font-semibold text-primary underline-offset-4 hover:underline">
+                Works with other Pocket apps
+              </Link>
               {app.windowsPage ? (
                 <Link href={app.windowsPage} className="text-sm font-semibold text-primary underline-offset-4 hover:underline">
                   {app.name} for Windows

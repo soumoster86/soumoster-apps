@@ -4,7 +4,7 @@ import { getApps } from "@/lib/content";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const apps = await getApps();
-  const staticRoutes = ["", "/apps", "/about", "/support", "/privacy"].map((path) => ({
+  const staticRoutes = ["", "/apps", "/ecosystem", "/about", "/support", "/privacy"].map((path) => ({
     url: `${SITE_URL}${path || "/"}`,
     changeFrequency: "weekly" as const,
     priority: path === "" ? 1 : 0.7,

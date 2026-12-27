@@ -49,7 +49,7 @@ export function SiteHeader() {
           <span className="font-heading text-lg font-bold">SouMoster</span>
         </Link>
 
-        <ul className="hidden items-center gap-1 md:flex">
+        <ul className="hidden items-center md:flex lg:gap-1">
           {NAV_LINKS.map((link) => {
             const active = pathname === link.href;
             return (
@@ -58,7 +58,7 @@ export function SiteHeader() {
                   href={link.href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "rounded-lg px-3 py-2 text-sm font-medium",
+                    "rounded-lg px-2 py-2 text-sm font-medium lg:px-3",
                     active ? "text-primary" : "text-muted hover:text-foreground",
                   )}
                 >
@@ -70,7 +70,7 @@ export function SiteHeader() {
           <li>
             <a
               href={GAMES_SITE_URL}
-              className="rounded-lg px-3 py-2 text-sm font-medium text-muted hover:text-foreground"
+              className="rounded-lg px-2 py-2 text-sm font-medium whitespace-nowrap text-muted hover:text-foreground lg:px-3"
             >
               Games <span aria-hidden="true">↗</span>
             </a>
