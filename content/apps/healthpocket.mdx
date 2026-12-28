@@ -1,0 +1,73 @@
+---
+slug: healthpocket
+name: HealthPocket
+tagline: Medicines, readings and medical records, kept on your phone
+job: Keep your medicines and health records in order
+category: Health
+status: in-development
+order: 15
+spotlight: false
+accent:
+  light: "#00796B"
+  dark: "#76D8C8"
+icon: /apps/healthpocket/icon.svg
+package: com.soumoster.healthpocket
+version: 0.1.0
+minAndroid: "8.0"
+playUrl: null
+testUrl: null
+highlights:
+  - Medicine reminders
+  - Sealed records vault
+features:
+  - icon: bell
+    title: Doses on time
+    body: Daily, on certain days, every few hours, a course that tapers, or only when needed. Tap Taken, Snooze or Skip from the reminder itself. The app counts what is left and tells you before you run out.
+  - icon: chart
+    title: Readings and symptoms, charted
+    body: Log blood pressure, sugar, weight, oxygen, temperature, pulse, sleep and water in two taps. See trends against your own targets, and switch units such as mg/dL and mmol/L. Symptoms and what set them off are kept beside them.
+  - icon: folder
+    title: Records sealed on the phone
+    body: Keep prescriptions, lab reports and discharge papers in an encrypted vault. The app reads their text on the phone, finds common lab values such as HbA1c, and charts them over time.
+  - icon: text
+    title: Ready for the doctor
+    body: Keep a log of visits with what was found and advised. Make a one-page summary PDF of your medicines and readings, or a CSV. Put a follow-up in CalendarPocket, or send the notes to NotesPocket.
+  - icon: ai
+    title: Optional AI, offline or with your own key
+    body: Explain a lab term, draft questions for your doctor or sum up the last 30 days. Run it in AIPocket on the same phone or with your own OpenAI key. It is off until you choose, you edit a version with names and numbers removed before it goes, and it never diagnoses.
+  - icon: lock
+    title: Locked, backed up, and for the family
+    body: Lock the app with your fingerprint or a PIN, which also encrypts the database. Keep yourself and family members in separate profiles, with an emergency card for each. Back up to one encrypted file you keep.
+screenshots: []
+privacy:
+  account: false
+  ads: false
+  internet: true
+  storage: On this phone, unless you use AI with your own OpenAI key
+  export: A doctor summary PDF, a CSV, or a password-protected backup file
+privacyPolicy: ./healthpocket/privacy.md
+released: null
+faqs:
+  - q: Does HealthPocket need an account?
+    a: No. There is no account, no ads and no analytics. Your medicines, readings and records stay on your phone, and SouMoster never receives them.
+  - q: Is it medical advice?
+    a: No. HealthPocket keeps your own information in order. Reference ranges and AI explanations are for information only, and neither replaces your doctor.
+  - q: Why does it ask for the internet?
+    a: Only to reach OpenAI, if you add your own key for the optional AI. Reminders, charts, records and search work without a connection.
+  - q: Are my records encrypted?
+    a: Yes. Prescriptions and lab reports are kept in a vault that is always encrypted, and a record is opened in memory without leaving a plain copy on the phone. Turn on App Lock and the rest of the database is encrypted too.
+  - q: Will a reminder show my medicine on the lock screen?
+    a: Not once App Lock is on. Lock-screen privacy is on by default, so the reminder says only that a dose is due, and you open the app to see which medicine.
+  - q: Is the cycle tracker always on?
+    a: No. It is hidden, and does nothing, until you switch it on in Settings. One tap there hides it again and deletes what it stored.
+  - q: Which Pocket apps does it work with?
+    a: ScanPocket for scanning papers, ReadPocket for opening a PDF, CalendarPocket for follow-up visits, NotesPocket for notes, CardsPocket for insurance cards and AIPocket for optional AI. Share a PDF or photo to HealthPocket from ScanPocket, PhotoPocket or FilePocket to keep it in your vault.
+  - q: Does AI see my name or phone number?
+    a: The text is cleaned first. Names, phone numbers, email addresses and addresses are replaced, and you see and can edit the cleaned version before anything is sent. With AIPocket it stays on your phone. With your own key it goes to OpenAI.
+---
+
+HealthPocket is a private home for the small things you track about your health: medicines and when to take them, readings such as blood pressure and sugar, symptoms, and the prescriptions and lab reports you carry to the doctor.
+
+There is no account and there are no ads. Records are encrypted on the phone, and the app reaches the internet only if you add your own OpenAI key for the optional AI.
+
+The app is still in development, so there is no Play button on this page yet.

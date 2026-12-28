@@ -28,6 +28,7 @@ export const POCKET_LINKS: PocketLink[] = [
   { from: "aipocket", to: "expensepocket", via: "ai", what: "Fills in an entry from a sentence, writes up your month and answers questions about your numbers." },
   { from: "aipocket", to: "filepocket", via: "ai", what: "Summarises or explains a text file, and turns a plain sentence into a file search." },
   { from: "aipocket", to: "toolspocket", via: "ai", what: "Finds the right tool from a description, writes out a sum and explains a reading." },
+  { from: "aipocket", to: "healthpocket", via: "ai", what: "Explains a lab term in plain words, drafts questions for your doctor and sums up the last 30 days, after names, phone numbers and addresses are taken out." },
 
   // AIPocket handing its own answers on
   { from: "aipocket", to: "notespocket", via: "button", what: "Save an answer as a note." },
@@ -49,16 +50,24 @@ export const POCKET_LINKS: PocketLink[] = [
   { from: "voicepocket", to: "playpocket", via: "button", what: "Play the recording." },
   { from: "voicepocket", to: "aipocket", via: "button", what: "Open the transcript in a chat to ask about it." },
 
+  { from: "healthpocket", to: "scanpocket", via: "button", what: "Scan a prescription or a lab report straight into your records." },
+  { from: "healthpocket", to: "readpocket", via: "button", what: "Open a lab report or prescription PDF to read it." },
+  { from: "healthpocket", to: "calendarpocket", via: "button", what: "Put a follow-up visit on the calendar." },
+  { from: "healthpocket", to: "notespocket", via: "button", what: "Save a visit's notes, or an AI answer, as a note." },
+  { from: "healthpocket", to: "cardspocket", via: "button", what: "Open it to keep insurance and ID cards." },
+
   { from: "photopocket", to: "playpocket", via: "button", what: "Play the videos in your timeline." },
   { from: "photopocket", to: "notespocket", via: "button", what: "Save a photo, or the text found in it, as a note." },
   { from: "photopocket", to: "calendarpocket", via: "button", what: "Add an event from the text on a photographed ticket." },
   { from: "photopocket", to: "filepocket", via: "button", what: "Show the folder a photo is in." },
+  { from: "photopocket", to: "healthpocket", via: "share", what: "Share a photo of a prescription or a report to keep it with your records." },
 
   { from: "filepocket", to: "playpocket", via: "button", what: "Play audio and video files." },
   { from: "filepocket", to: "readpocket", via: "button", what: "Open a PDF to mark up or sign." },
   { from: "filepocket", to: "notespocket", via: "button", what: "Save a text file as a note." },
   { from: "filepocket", to: "voicepocket", via: "share", what: "Share an audio file to have it transcribed." },
   { from: "filepocket", to: "aipocket", via: "share", what: "Share a PDF or photo to ask about it." },
+  { from: "filepocket", to: "healthpocket", via: "share", what: "Share a PDF or photo to keep it with your records." },
 
   { from: "toolspocket", to: "notespocket", via: "button", what: "Save a result or a reading as a note." },
   { from: "toolspocket", to: "filepocket", via: "button", what: "Send a photo from the AR tape measure." },
@@ -69,6 +78,7 @@ export const POCKET_LINKS: PocketLink[] = [
   { from: "scanpocket", to: "notespocket", via: "share", what: "Share the text read from a page." },
   { from: "scanpocket", to: "cardspocket", via: "share", what: "Share a picture of a card to start a new one." },
   { from: "scanpocket", to: "filepocket", via: "share", what: "Share a scan to save it in a folder you pick." },
+  { from: "scanpocket", to: "healthpocket", via: "share", what: "Share a scanned prescription or report to keep it in the vault." },
 
   { from: "readpocket", to: "calendarpocket", via: "share", what: "Share a ticket's text to start an event." },
   { from: "readpocket", to: "notespocket", via: "share", what: "Share a passage to keep it as a note." },
@@ -88,6 +98,7 @@ export const POCKET_ROLES: Record<string, string> = {
   readpocket: "The desk for PDFs. Downloads, scans and attachments come here to be read, marked up and signed.",
   scanpocket: "Gets paper into the phone, as a PDF, a picture or text the other apps can use.",
   voicepocket: "Gets speech into the phone, as text you can search, summarise and pass on.",
+  healthpocket: "The home for health papers. Scans, PDFs and photos arrive sealed in a vault, and visits go out as events and notes.",
   photopocket: "Your gallery, and a way in for whatever you photographed: text, tickets and videos.",
   filepocket: "The shelf underneath. It finds any file and opens it in the app made for it.",
   playpocket: "The player for the rest. Episodes, recordings, clips and files from other apps play here.",
@@ -164,6 +175,24 @@ export const JOURNEYS: Journey[] = [
     ],
   },
   {
+    title: "A prescription, on schedule",
+    gain: "The paper becomes a reminder, and the follow-up is already on your calendar.",
+    steps: [
+      { app: "scanpocket", text: "Photographs the prescription and cleans up the picture." },
+      { app: "healthpocket", text: "Share the scan here to keep it sealed in the vault, then add the medicines and their reminders." },
+      { app: "calendarpocket", text: "Takes the follow-up visit, with the doctor and clinic filled in. You choose the time." },
+    ],
+  },
+  {
+    title: "A lab report, explained",
+    gain: "You walk into the appointment knowing what to ask.",
+    steps: [
+      { app: "healthpocket", text: "Reads the report on the phone, charts the values over time and keeps the PDF encrypted." },
+      { app: "aipocket", text: "Explains the terms in plain words, from a copy with your name and numbers taken out. You check it before it goes." },
+      { app: "notespocket", text: "Tap Save to NotesPocket to keep the explanation and your questions." },
+    ],
+  },
+  {
     title: "What this month cost",
     gain: "A plain explanation of your spending, written where the numbers already are.",
     steps: [
@@ -203,6 +232,10 @@ export const ECOSYSTEM_FAQS = [
   {
     q: "Why does AIPocket say it can't connect?",
     a: "Android lets the apps share AI only when both were signed by SouMoster with the same key. Install them all from the same place, and check that AIPocket has a model downloaded.",
+  },
+  {
+    q: "Does AIPocket see my health records?",
+    a: "Only what you choose to send. In HealthPocket you tap an AI task, and the text first has names, phone numbers, email addresses and addresses taken out. You see and can edit that copy before it goes, and with AIPocket it stays on the phone.",
   },
   {
     q: "Which apps never use AI?",
