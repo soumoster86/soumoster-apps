@@ -88,7 +88,7 @@ function edgeShape(from: Point, to: Point, fromRadius: number, toRadius: number)
 }
 
 export function PocketMap({ apps, children }: { apps: MapApp[]; children: ReactNode }) {
-  const [selected, setSelected] = useState("feedpocket");
+  const [selected, setSelected] = useState("healthpocket");
   const bySlug = useMemo(() => new Map(apps.map((app) => [app.slug, app])), [apps]);
 
   const { nodes, edges } = useMemo(() => {
