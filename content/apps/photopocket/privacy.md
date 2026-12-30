@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-27"
+updated: "2026-12-29"
 ---
 
 PhotoPocket is an Android app by SouMoster for browsing photos, RAW images, videos and GIFs, editing non-destructively, scrubbing metadata and locking private files in a vault. This is the privacy policy for the app. The website has its own policy.
@@ -34,14 +34,14 @@ Optional whole-app lock protects PhotoPocket with Android biometric/device crede
 
 ## Optional AI features
 
-All AI features are **off by default**. In Settings you choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key. PhotoPocket declares the internet permission solely to reach OpenAI if you choose it.
+All AI features are **off by default**. In Settings you choose where they run: in AIPocket on the same phone, or at OpenAI or Google Gemini with your own API key. PhotoPocket declares the internet permission solely to reach OpenAI or Google Gemini if you choose it.
 
 For a photo, PhotoPocket first shows you an EXIF-free preview, resized to `<= 1024 px`. That preview is used only when you tap **Describe** or **Extract Text** or ask a question about the photo. A question also includes your earlier questions and answers about that photo. **Natural-Language Search** uses no photo. It uses the words you type, along with some of the city names, camera models and scene labels in your library, so your request can be matched to them.
 
 - **With AIPocket:** this is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy). A question also includes text PhotoPocket has already read from the photo.
-- **With OpenAI:** this goes directly from your phone to OpenAI over an encrypted connection, and only when you tap. OpenAI handles it under its own terms and privacy policy. Your key is encrypted with Android Keystore and is sent only to OpenAI. Usage is billed to your OpenAI account.
+- **With OpenAI or Google Gemini:** this goes directly from your phone to the service you chose over an encrypted connection, and only when you tap. OpenAI or Google handles it under its own terms and privacy policy. Your key is encrypted with Android Keystore and is sent only to the service it belongs to. Usage is billed to your account with that service. If your Gemini key is a free one, Google may use what you send to improve its products, and people may review it.
 
-Two more switches work only with AIPocket, can run in the background, and are off until you turn them on. Neither ever uses OpenAI:
+Two more switches work only with AIPocket, can run in the background, and are off until you turn them on. Neither ever uses OpenAI or Gemini:
 
 - **Suggest captions:** passes photo previews to AIPocket while the phone is charging and not in use. A caption or tag is added only when you approve it.
 - **Search by meaning:** passes your photos' captions, tags, scene labels, places and recognised text to AIPocket, and later the words you search for, so a search can find related photos.

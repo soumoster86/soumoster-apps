@@ -29,6 +29,7 @@ export const POCKET_LINKS: PocketLink[] = [
   { from: "aipocket", to: "filepocket", via: "ai", what: "Summarises or explains a text file, and turns a plain sentence into a file search." },
   { from: "aipocket", to: "toolspocket", via: "ai", what: "Finds the right tool from a description, writes out a sum and explains a reading." },
   { from: "aipocket", to: "healthpocket", via: "ai", what: "Explains a lab term in plain words, drafts questions for your doctor and sums up the last 30 days, after names, phone numbers and addresses are taken out." },
+  { from: "aipocket", to: "playpocket", via: "ai", what: "Explains and translates subtitles, answers questions about a paused frame and searches your library in plain words." },
 
   // AIPocket handing its own answers on
   { from: "aipocket", to: "notespocket", via: "button", what: "Save an answer as a note." },
@@ -40,6 +41,12 @@ export const POCKET_LINKS: PocketLink[] = [
   { from: "feedpocket", to: "browsepocket", via: "button", what: "Open the original page, or watch a YouTube video." },
   { from: "feedpocket", to: "playpocket", via: "button", what: "Play a podcast episode or video you downloaded." },
   { from: "feedpocket", to: "calendarpocket", via: "button", what: "Turn an article into an event to remember." },
+
+  { from: "playpocket", to: "voicepocket", via: "button", what: "Transcribe an audio file." },
+  { from: "playpocket", to: "notespocket", via: "button", what: "Save a timestamped note or a transcript." },
+  { from: "playpocket", to: "scanpocket", via: "button", what: "Read a QR code or text from a video frame." },
+  { from: "playpocket", to: "filepocket", via: "button", what: "Show the folder a file is in." },
+  { from: "playpocket", to: "calendarpocket", via: "button", what: "Add a reminder to carry on watching." },
 
   { from: "browsepocket", to: "notespocket", via: "button", what: "Send a page link, selected text or an AI summary to a note." },
   { from: "browsepocket", to: "readpocket", via: "button", what: "Download a PDF and open it to read." },
@@ -71,6 +78,11 @@ export const POCKET_LINKS: PocketLink[] = [
 
   { from: "toolspocket", to: "notespocket", via: "button", what: "Save a result or a reading as a note." },
   { from: "toolspocket", to: "filepocket", via: "button", what: "Send a photo from the AR tape measure." },
+
+  { from: "toolspocket", to: "expensepocket", via: "button", what: "Offer your share of a split bill as a draft entry." },
+  { from: "toolspocket", to: "calendarpocket", via: "button", what: "Add a date you worked out as a reminder." },
+
+  { from: "scanpocket", to: "toolspocket", via: "button", what: "Split the bill on a scanned receipt." },
 
   { from: "calendarpocket", to: "notespocket", via: "button", what: "Start meeting notes with the time and place filled in." },
 
@@ -239,6 +251,6 @@ export const ECOSYSTEM_FAQS = [
   },
   {
     q: "Which apps never use AI?",
-    a: "PlayPocket and CardsPocket. PlayPocket plays files, and CardsPocket holds your cards. Neither has internet access, and neither talks to AIPocket.",
+    a: "CardsPocket. It holds your cards, has no internet access and does not talk to AIPocket.",
   },
 ];

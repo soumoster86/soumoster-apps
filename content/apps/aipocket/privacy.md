@@ -1,18 +1,26 @@
 ---
-updated: "2026-12-27"
+updated: "2026-12-30"
 ---
 
 AIPocket is an Android app by SouMoster that runs open language models on your phone. This is the privacy policy for the app. The website has its own policy.
 
 ## What stays on the phone
 
-Your chats, the files you attach, your settings and your profile name and photo are stored on your device. SouMoster does not offer an account, and the app does not show ads, use analytics or send crash reports. The questions you ask and the answers you get are produced on the phone and are never sent to SouMoster or to an AI service.
+Your chats, the files you attach, your settings and your profile name and photo are stored on your device. SouMoster does not offer an account, and the app does not show ads, use analytics or send crash reports. With a model on your phone, the questions you ask and the answers you get are produced on the phone and are not sent to an AI service. The one exception is a chat you switch to OpenAI or Google Gemini with your own key, described below. SouMoster never receives your questions or answers.
 
 ## Models
 
 A model is a file you choose to download. The download starts only when you tap it, and it comes from huggingface.co or hf.co, the hosts the app allows, including when you paste a link of your own. The host sees the request for that file, as any website would. A model you add from your phone's files is copied into the app's private storage and goes nowhere.
 
-Chat, attached files, tools, voice questions and read aloud use no network.
+With a model on your phone, chat, attached files, tools, voice questions and read aloud use no network.
+
+## Online models with your own key
+
+This is optional and off until you add an OpenAI or Google Gemini key in Settings. A chat uses an online model only after you pick it for that chat and accept a notice of what is sent. The app never switches a chat by itself, never for incognito chats and never for requests from other Pocket apps.
+
+When a chat uses an online model, your message, the earlier messages in that chat, your About you, remembered facts and Answer style, the chat's instructions, the photos you attach, and passages from attached files and web pages are sent directly from your phone to OpenAI or Google. Audio is not sent. You are asked before photos are sent, and you can choose to send only the words read from them.
+
+OpenAI or Google handles what it receives under its own terms and privacy policy, and usage is billed to your account. With free Gemini use, Google may use what it receives to improve its products, and people may read it. Your key is encrypted on the phone, is sent only to the service it belongs to and is never in a backup. Removing the key returns that service's chats to the model on the phone.
 
 ## Online search
 
@@ -62,9 +70,9 @@ App Lock is optional. Its PIN of 4 to 8 digits is stored only as a salted hash, 
 
 ## Answering other Pocket apps
 
-Other Pocket apps, such as NotesPocket or PhotoPocket, can ask AIPocket to answer for them when you choose AIPocket in their AI settings. The app passes the text for that request and, from PhotoPocket, sometimes a small copy of a photo. A model on your phone answers, and the answer goes back to the app that asked. These requests use no network and never start an online search.
+Other Pocket apps, such as NotesPocket or PhotoPocket, can ask AIPocket to answer for them when you choose AIPocket in their AI settings. The app passes the text for that request and, sometimes a small picture: a photo from PhotoPocket, a page from ScanPocket or ReadPocket, or a paused video frame from PlayPocket. A model on your phone answers, and the answer goes back to the app that asked. These requests use no network and never start an online search.
 
-AIPocket does not add these requests to your chats or keep them afterwards, and it deletes its temporary copy of a photo once the request ends. Android lets only apps signed by the same developer connect, and AIPocket refuses requests while it is locked. What each app passes is described in its own privacy policy.
+AIPocket does not add these requests to your chats or keep them afterwards, and it deletes its temporary copy of a picture once the request ends. Android lets only apps signed by the same developer connect, and AIPocket refuses requests while it is locked. What each app passes is described in its own privacy policy.
 
 ## Pocket actions, reports and other apps
 
@@ -74,11 +82,11 @@ Report response saves a note about an answer on your phone. Write e-mail opens y
 
 ## Permissions
 
-AIPocket asks to use the internet and check the network state, for model downloads, online search, topic packs and saving web pages. It asks to show notifications, and runs a foreground service while a model downloads or an answer is being written. A notification tells you when an answer is ready and does not show its text. It asks for the microphone only when you use voice input. It asks for no contacts, location, camera or storage permission.
+AIPocket asks to use the internet and check the network state, for model downloads, online search, topic packs, saving web pages and the online models you add a key for. It asks to show notifications, and runs a foreground service while a model downloads or an answer is being written. A notification tells you when an answer is ready and does not show its text. It asks for the microphone only when you use voice input. It asks for no contacts, location, camera or storage permission.
 
 ## Backups and deleting your data
 
-A backup is one `.aipocket` file saved where you choose, and you can protect it with a password. It holds your chats, projects, settings and files, and leaves out the model, your profile, your PIN and your lookup keys. Android's cloud backup and device-to-device transfer are turned off for the app.
+A backup is one `.aipocket` file saved where you choose, and you can protect it with a password. It holds your chats, projects, settings and files, and leaves out the model, your profile, your PIN and your search and AI service keys. Android's cloud backup and device-to-device transfer are turned off for the app.
 
 To remove everything the app keeps, uninstall it or use Android Settings → Apps → AIPocket → Storage → Clear storage. Backup files and anything you shared stay where you saved or sent them until you delete them. SouMoster holds no AIPocket data, so there is nothing to request from us. A forgotten PIN cannot be reset.
 

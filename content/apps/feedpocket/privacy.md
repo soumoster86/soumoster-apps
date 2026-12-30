@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-27"
+updated: "2026-12-29"
 ---
 
 FeedPocket is an Android app by SouMoster for following websites, blogs, podcasts and channels through their RSS, Atom, RDF and JSON feeds. This is the privacy policy for the app. The website has its own policy.
@@ -24,12 +24,12 @@ Read Aloud uses the text-to-speech voice already on your phone; FeedPocket does 
 
 ## Optional AI
 
-The AI features are off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key.
+The AI features are off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI or Google Gemini with your own API key.
 
 When you tap Summarize or ask a question about an article, the article's title and text are used, up to a limit, along with your question. For a digest, the app first shows you the headlines, their sources and short excerpts, and uses them only after you confirm. For a rule draft, only the sentence you type is used. Nothing happens automatically or in the background.
 
 - **With AIPocket:** this is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy).
-- **With OpenAI:** this goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. Your key is encrypted with Android Keystore, stays on the phone and is sent only to OpenAI. Usage is billed to your OpenAI account.
+- **With OpenAI or Google Gemini:** this goes directly from your phone to the service you chose over an encrypted connection, and OpenAI or Google handles it under its own terms and privacy policy. Your key is encrypted with Android Keystore, stays on the phone and is sent only to the service it belongs to. Usage is billed to your account with that service. If your Gemini key is a free one, Google may use what you send to improve its products, and people may review it.
 
 SouMoster never sees your key, the articles or your questions. To stop, switch off the AI tools in Settings. You can remove a saved key there too.
 

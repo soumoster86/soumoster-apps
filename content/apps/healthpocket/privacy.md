@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-28"
+updated: "2026-12-29"
 ---
 
 HealthPocket is an Android app by SouMoster for keeping track of medicines, health readings, symptoms and medical records on the phone. This is the privacy policy for the app. The website has its own policy.
@@ -24,12 +24,12 @@ The cycle tracker is off. It stays hidden, and nothing is kept for it, until you
 
 ## Optional AI
 
-The AI features are off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key. Nothing runs automatically or in the background. You tap a task, such as explaining terms, preparing questions for your doctor or summarising the last 30 days.
+The AI features are off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI or Google Gemini with your own API key. Nothing runs automatically or in the background. You tap a task, such as explaining terms, preparing questions for your doctor or summarising the last 30 days.
 
 Before anything is sent, the app removes names, phone numbers, email addresses and street addresses from the text, and shows you the cleaned text. You can change it, and nothing is sent until you tap.
 
 - **With AIPocket:** the text is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy).
-- **With OpenAI:** the text goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. Your key is encrypted with Android Keystore, stays on the phone and is sent only to OpenAI. Usage is billed to your OpenAI account.
+- **With OpenAI or Google Gemini:** the text goes directly from your phone to the service you chose over an encrypted connection, and OpenAI or Google handles it under its own terms and privacy policy. Your key is encrypted with Android Keystore, stays on the phone and is sent only to the service it belongs to. Usage is billed to your account with that service. If your Gemini key is a free one, Google may use what you send to improve its products, and people may review it. Google asks people not to send personal or sensitive information that way, so use a paid key or AIPocket for health records.
 
 This is why the app has the internet permission, and it is the only reason. SouMoster never sees your key, your records or your questions. To stop, set AI to Off in Settings. You can remove a saved key there too.
 
@@ -43,7 +43,7 @@ You can lock HealthPocket with your phone's fingerprint, face or screen lock, or
 
 ## Backups and exports
 
-Android cloud backup is switched off for HealthPocket. You can make a backup file, protected with a password, with your data and your records. You can also make a summary PDF for a doctor, or a CSV file. These files go only where you save or share them, and a PDF or CSV is not encrypted. A backup does not include your OpenAI key.
+Android cloud backup is switched off for HealthPocket. You can make a backup file, protected with a password, with your data and your records. You can also make a summary PDF for a doctor, or a CSV file. These files go only where you save or share them, and a PDF or CSV is not encrypted. A backup does not include your OpenAI or Gemini key.
 
 ## Deleting your data
 

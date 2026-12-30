@@ -117,7 +117,7 @@ export default async function EcosystemPage() {
           </p>
           <p className="mt-4 text-muted">
             It runs on the phone, so a note, a scan or a month of spending is read without being uploaded. It works
-            in Airplane Mode, and it costs nothing per question. Most of these apps also accept your own OpenAI key if
+            in Airplane Mode, and it costs nothing per question. Most of these apps also accept your own OpenAI or Gemini key if
             you prefer that. AI stays optional: every app does its own job without it.
           </p>
           <Link

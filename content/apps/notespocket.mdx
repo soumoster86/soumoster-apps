@@ -12,7 +12,7 @@ accent:
   dark: "#8FD5B5"
 icon: /apps/notespocket/icon.svg
 package: com.notespocket
-version: 1.0.0
+version: 1.3.0
 minAndroid: "8.0"
 playUrl: https://play.google.com/store/apps/details?id=com.notespocket
 testUrl: null
@@ -22,22 +22,22 @@ highlights:
 features:
   - icon: text
     title: Notes and images
-    body: Write a note and keep it in a library on this phone. Attach a picture and the file stays with the note.
+    body: Write a note with colours and attached pictures that stay with it. Export a note as text or PDF, and save everything to one backup file you keep, with a password if you like.
   - icon: checklist
     title: Checklists
     body: Tick items off without an account behind the list.
   - icon: tag
-    title: Labels
-    body: Group notes with labels that stay on the device.
+    title: Folders, labels and search
+    body: Put notes in folders, tag them with labels, pin the important ones and search titles, text and list items. Archive what is done, and get deleted notes back from Trash for 30 days.
   - icon: bell
     title: Reminders
     body: A reminder is an alarm on the phone. It can notify you, and it does not need a cloud account.
   - icon: ai
     title: Optional AI, offline or with your own key
-    body: Summarise or rewrite a note, fix its spelling or turn it into a checklist. Run it in AIPocket on the same phone or with your own OpenAI key. Off until you choose, and only that note's words are used.
+    body: Summarise or rewrite a note, fix its spelling or turn it into a checklist. Run it in AIPocket on the same phone or with your own OpenAI or Gemini key. Off until you choose, and only that note's words are used.
   - icon: lock
-    title: App lock
-    body: Open your notes with the fingerprint or PIN already on the phone.
+    title: Lock, widget and tile
+    body: Open your notes with your fingerprint, screen lock or a PIN. A home screen widget and a Quick Settings tile are there for quick notes.
 screenshots:
   - src: /apps/notespocket/screens/home.webp
     alt: NotesPocket home screen with a grid of notes, including a recipe, a book club note and a grocery checklist
@@ -49,17 +49,17 @@ privacy:
   account: false
   ads: false
   internet: true
-  storage: On this phone, unless you use AI with your own OpenAI key
-  export: Notes stay on this phone
+  storage: On this phone, unless you use AI with your own OpenAI or Gemini key
+  export: A backup file you keep, or a note exported as text or PDF
 privacyPolicy: ./notespocket/privacy.md
 released: null
 faqs:
   - q: Do notes sync to an account?
     a: No. Notes, checklists, labels, reminders and images stay on this phone.
   - q: Does NotesPocket use AI?
-    a: Only if you turn it on in Settings. Choose AIPocket, which runs on the same phone and needs no key, or add your own OpenAI key. You can then summarise or rewrite a note, fix its spelling, turn it into a checklist or get a suggested title. Each time you tap one of these, that note's words are used, but not its images or your other notes. With AIPocket the text stays on your phone. With a key it goes to OpenAI. SouMoster does not receive the key or the text.
+    a: Only if you turn it on in Settings. Choose AIPocket, which runs on the same phone and needs no key, or add your own OpenAI or Gemini key. You can then summarise or rewrite a note, fix its spelling, turn it into a checklist or get a suggested title. Each time you tap one of these, that note's words are used, but not its images or your other notes. With AIPocket the text stays on your phone. With a key it goes to the service you chose, OpenAI or Google. SouMoster does not receive the key or the text.
   - q: Why does the app have an internet permission?
-    a: Only to reach OpenAI, if you add your own key. With AI off, or running in AIPocket, NotesPocket does not connect to anything.
+    a: Only to reach OpenAI or Google Gemini, if you add your own key. With AI off, or running in AIPocket, NotesPocket does not connect to anything.
   - q: How do reminders work?
     a: They are alarms on the device. NotesPocket can ask to post notifications and to reschedule alarms after a restart.
   - q: Can I lock the app?
@@ -68,6 +68,6 @@ faqs:
 
 NotesPocket holds notes, checklists and reminders on the phone. Labels and pictures stay with the notes they belong to.
 
-There is no account and there are no ads. Reminders are local alarms, not messages sent through a SouMoster server. You can also have AI summarise or tidy up a note, either in AIPocket on the same phone or with your own OpenAI key. That stays off until you choose one.
+There is no account and there are no ads. Reminders are local alarms, not messages sent through a SouMoster server. You can also have AI summarise or tidy up a note, either in AIPocket on the same phone or with your own OpenAI or Gemini key. That stays off until you choose one.
 
 The app is still in development, so there is no Play button on this page yet.

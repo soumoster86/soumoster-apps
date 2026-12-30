@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-01"
+updated: "2026-12-30"
 ---
 
 PlayPocket is an Android app by SouMoster for playing videos and music that are already on the phone. This is the privacy policy for the app. The website has its own policy.
@@ -7,6 +7,14 @@ PlayPocket is an Android app by SouMoster for playing videos and music that are 
 ## What stays on the phone
 
 Video and audio files remain where you stored them. Playlists, favourites and playback position stay on the device. SouMoster does not offer an account, and the app does not show ads. Nothing is uploaded to a SouMoster server.
+
+## Optional AI
+
+PlayPocket's AI actions work only with AIPocket, a separate app on the same phone. Depending on the action you choose, PlayPocket passes AIPocket a paused video frame and your question, subtitle lines or a transcript, your search words, or your media titles and subtitle text for search by meaning. A model on the phone answers, and nothing is uploaded. AIPocket has [its own privacy policy](/apps/aipocket/privacy).
+
+## Backups, app lock and other apps
+
+A backup is a file you save where you choose, with a password if you like. App lock uses the phone's fingerprint or PIN, or a PIN for PlayPocket. When you choose to send something to another app, such as a screenshot or a note to NotesPocket, only that item is passed to it.
 
 ## Permissions
 

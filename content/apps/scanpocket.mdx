@@ -12,7 +12,7 @@ accent:
   dark: "#A9C7FF"
 icon: /apps/scanpocket/icon.svg
 package: com.scanpocket
-version: 1.0.0
+version: 1.3.0
 minAndroid: "8.0"
 playUrl: https://play.google.com/store/apps/details?id=com.scanpocket
 testUrl: null
@@ -22,7 +22,7 @@ highlights:
 features:
   - icon: scan
     title: Scan to a clean PDF
-    body: Capture a page and keep the PDF in a private library on this phone.
+    body: Scan with the camera or import photos and PDFs. Reorder, rotate or add pages, combine documents, and keep them in folders.
   - icon: text
     title: Read the text on a page
     body: Pull the words off a page without sending the page to a SouMoster account.
@@ -34,10 +34,10 @@ features:
     body: Mark a page and sign it, then share the file only if you choose to.
   - icon: shield
     title: A private library
-    body: Documents stay on this phone, with no account and no ads. Lock the library with the fingerprint or PIN already on the phone.
+    body: Documents stay on this phone, with no account and no ads. Lock the library with your fingerprint or PIN, and save it to a backup file, encrypted with a password if you like.
   - icon: ai
     title: Optional AI, offline or with your own key
-    body: Summarise a scan, find its key details or get a suggested name. Run it in AIPocket on the same phone or with your own OpenAI key. Off until you choose, and only recognised text is used.
+    body: Ask about a scan, summarise it, find its key details, read a hard page from its image or get a suggested name and folder. Run it in AIPocket on the same phone or with your own OpenAI or Gemini key. Off until you choose.
 screenshots:
   - src: /apps/scanpocket/screens/home.webp
     alt: ScanPocket home screen with Scan Document, Scan QR and Create QR code
@@ -51,23 +51,23 @@ privacy:
   account: false
   ads: false
   internet: true
-  storage: On this phone, unless you use AI with your own OpenAI key
-  export: Share a PDF or image from the share sheet
+  storage: On this phone, unless you use AI with your own OpenAI or Gemini key
+  export: Share a PDF or image, or save a backup file
 privacyPolicy: ./scanpocket/privacy.md
 released: null
 faqs:
   - q: Does ScanPocket need an account?
     a: No. The library stays on the phone.
   - q: Why does the app have an internet permission?
-    a: To reach OpenAI, if you add your own key for the optional AI features. AI that runs in AIPocket does not need it. A Google Play services library also adds it for the on-device scanner. SouMoster does not upload your documents to a server of its own.
+    a: To reach OpenAI or Google Gemini, if you add your own key for the optional AI features. AI that runs in AIPocket does not need it. A Google Play services library also adds it for the on-device scanner. SouMoster does not upload your documents to a server of its own.
   - q: Does ScanPocket use AI?
-    a: Only if you turn it on in Settings. Choose AIPocket, which runs on the same phone and needs no key, or add your own OpenAI key. You can then summarise a scan, find its key details or get a suggested name. Each time you tap one of these, the scan's recognised text is used, but not its page images. With AIPocket the text stays on your phone. With a key it goes to OpenAI. SouMoster does not receive the key or the text.
+    a: Only if you turn it on in Settings. Choose AIPocket, which runs on the same phone and needs no key, or add your own OpenAI or Gemini key. You can then ask about a scan, summarise it, find its key details, read a page from its image or get a suggested name and folder. These use the recognised text. A page image is used when you ask for a page to be read from it, or when there is no recognised text, and AIPocket may look at the first page to suggest a name. With AIPocket everything stays on your phone. With a key it goes to the service you chose, OpenAI or Google. SouMoster does not receive the key, text or images.
   - q: Can I lock the library?
     a: Yes. App lock uses the fingerprint or PIN already on the phone.
 ---
 
 ScanPocket is the Pocket app for documents, text and QR codes. Scan a page into a PDF, read the words on it, make a QR code, and sign a page.
 
-The library is on the phone. There is no SouMoster account, and there are no ads. Sharing a file uses the Android share sheet, which you start yourself. You can also have AI summarise a scan or find its key details, either in AIPocket on the same phone or with your own OpenAI key. That stays off until you choose one.
+The library is on the phone. There is no SouMoster account, and there are no ads. Sharing a file uses the Android share sheet, which you start yourself. You can also have AI summarise a scan or find its key details, either in AIPocket on the same phone or with your own OpenAI or Gemini key. That stays off until you choose one.
 
 The app is still in development, so this page does not offer a Google Play button until a listing is live.

@@ -1,12 +1,12 @@
 ---
-updated: "2026-12-27"
+updated: "2026-12-30"
 ---
 
 ToolsPocket is an Android app by SouMoster with everyday tools for measuring, calculating, converting and reading your phone's sensors. This is the privacy policy for the app. The website has its own policy.
 
 ## What stays on the phone
 
-Saved readings, the calculator tape, favourites, calibrations, timers, sensor recordings and preferences are all stored on your device. SouMoster does not offer an account, and the app does not show ads, use analytics or send crash reports. SouMoster never receives your data. If you use the AI features below with your own OpenAI key, what each one says it uses goes to OpenAI.
+Saved readings, scenarios and projects, the calculator tape, favourites, calibrations, timers, sensor recordings and preferences are all stored on your device. SouMoster does not offer an account, and the app does not show ads, use analytics or send crash reports. SouMoster never receives your data. If you use the AI features below with your own OpenAI or Gemini key, what each one says it uses goes to the service you chose.
 
 ## Camera
 
@@ -36,22 +36,22 @@ ARCore powers the AR tape measure. Google says ARCore collects performance and d
 
 ## AI features
 
-AI features are optional and stay off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key.
+AI features are optional and stay off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI or Google Gemini with your own API key.
 
 When you find a tool, describe a sum or ask for a conversion, only the words you typed are used, along with the list of tools or units to choose from. When you tap Explain with AI on a sensor tool, the tool's name and the number on screen are used. Your location, history and other readings are not. Nothing happens automatically or in the background.
 
 - **With AIPocket:** this is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy).
-- **With OpenAI:** this goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. The app asks you to agree the first time. Your key is encrypted on the phone, is sent only to OpenAI, and is left out of Android backups and device-to-device transfer. Usage is billed to your OpenAI account.
+- **With OpenAI or Google Gemini:** this goes directly from your phone to the service you chose over an encrypted connection, and OpenAI or Google handles it under its own terms and privacy policy. The app asks you to agree the first time. Your key is encrypted on the phone, is sent only to the service it belongs to, and is left out of Android backups and device-to-device transfer. Usage is billed to your account with that service. If your Gemini key is a free one, Google may use what you send to improve its products, and people may review it.
 
 SouMoster never receives your key or the text. To stop, set AI to Off in Settings. You can remove a saved key there too.
 
 ## Sharing and other apps
 
-Apart from the AI features above, your data leaves ToolsPocket only when you send it: sharing a result, saving one as a note in NotesPocket, exporting a CSV, or sending an AR photo to FilePocket or another app. That app gets only what you sent, and handles it under its own privacy policy.
+Apart from the AI features above, your data leaves ToolsPocket only when you send it: sharing a result, saving one as a note in NotesPocket, sending a draft entry to ExpensePocket or a reminder to CalendarPocket, exporting a CSV, or sending an AR photo to FilePocket or another app. That app gets only what you sent, and handles it under its own privacy policy.
 
 ## Backups and deleting your data
 
-Readings, calibrations, history and your OpenAI key are left out of Android backups and device-to-device transfer. Preferences may move with Android's backup. The backup in Settings is a plain file you choose where to keep. To remove the app's data, use Android Settings → Apps → ToolsPocket → Storage → Clear storage. AR photos are in your gallery, under Pictures/ToolsPocket. SouMoster holds no ToolsPocket data, so there is nothing to request from us.
+Readings, calibrations, history and your OpenAI and Gemini keys are left out of Android backups and device-to-device transfer. Preferences may move with Android's backup. The backup in Settings is a plain file you choose where to keep. To remove the app's data, use Android Settings → Apps → ToolsPocket → Storage → Clear storage. AR photos are in your gallery, under Pictures/ToolsPocket. SouMoster holds no ToolsPocket data, so there is nothing to request from us.
 
 ## Contact
 

@@ -12,7 +12,7 @@ accent:
   dark: "#76D8C8"
 icon: /apps/healthpocket/icon.svg
 package: com.soumoster.healthpocket
-version: 0.1.0
+version: 0.5.0
 minAndroid: "8.0"
 playUrl: null
 testUrl: null
@@ -34,7 +34,7 @@ features:
     body: Keep a log of visits with what was found and advised. Make a one-page summary PDF of your medicines and readings, or a CSV. Put a follow-up in CalendarPocket, or send the notes to NotesPocket.
   - icon: ai
     title: Optional AI, offline or with your own key
-    body: Explain a lab term, draft questions for your doctor or sum up the last 30 days. Run it in AIPocket on the same phone or with your own OpenAI key. It is off until you choose, you edit a version with names and numbers removed before it goes, and it never diagnoses.
+    body: Explain a lab term, draft questions for your doctor or sum up the last 30 days. Run it in AIPocket on the same phone or with your own OpenAI or Gemini key. It is off until you choose, you edit a version with names and numbers removed before it goes, and it never diagnoses.
   - icon: lock
     title: Locked, backed up, and for the family
     body: Lock the app with your fingerprint or a PIN, which also encrypts the database. Keep yourself and family members in separate profiles, with an emergency card for each. Back up to one encrypted file you keep.
@@ -43,7 +43,7 @@ privacy:
   account: false
   ads: false
   internet: true
-  storage: On this phone, unless you use AI with your own OpenAI key
+  storage: On this phone, unless you use AI with your own OpenAI or Gemini key
   export: A doctor summary PDF, a CSV, or a password-protected backup file
 privacyPolicy: ./healthpocket/privacy.md
 released: null
@@ -53,7 +53,7 @@ faqs:
   - q: Is it medical advice?
     a: No. HealthPocket keeps your own information in order. Reference ranges and AI explanations are for information only, and neither replaces your doctor.
   - q: Why does it ask for the internet?
-    a: Only to reach OpenAI, if you add your own key for the optional AI. Reminders, charts, records and search work without a connection.
+    a: Only to reach OpenAI or Google Gemini, if you add your own key for the optional AI. Reminders, charts, records and search work without a connection.
   - q: Are my records encrypted?
     a: Yes. Prescriptions and lab reports are kept in a vault that is always encrypted, and a record is opened in memory without leaving a plain copy on the phone. Turn on App Lock and the rest of the database is encrypted too.
   - q: Will a reminder show my medicine on the lock screen?
@@ -63,11 +63,11 @@ faqs:
   - q: Which Pocket apps does it work with?
     a: ScanPocket for scanning papers, ReadPocket for opening a PDF, CalendarPocket for follow-up visits, NotesPocket for notes, CardsPocket for insurance cards and AIPocket for optional AI. Share a PDF or photo to HealthPocket from ScanPocket, PhotoPocket or FilePocket to keep it in your vault.
   - q: Does AI see my name or phone number?
-    a: The text is cleaned first. Names, phone numbers, email addresses and addresses are replaced, and you see and can edit the cleaned version before anything is sent. With AIPocket it stays on your phone. With your own key it goes to OpenAI.
+    a: The text is cleaned first. Names, phone numbers, email addresses and addresses are replaced, and you see and can edit the cleaned version before anything is sent. With AIPocket it stays on your phone. With your own key it goes to the service you chose, OpenAI or Google. If a Gemini key is a free one, Google may use the text to improve its products and people may review it, so use a paid key or AIPocket for health records.
 ---
 
 HealthPocket is a private home for the small things you track about your health: medicines and when to take them, readings such as blood pressure and sugar, symptoms, and the prescriptions and lab reports you carry to the doctor.
 
-There is no account and there are no ads. Records are encrypted on the phone, and the app reaches the internet only if you add your own OpenAI key for the optional AI.
+There is no account and there are no ads. Records are encrypted on the phone, and the app reaches the internet only if you add your own OpenAI or Gemini key for the optional AI.
 
 The app is still in development, so there is no Play button on this page yet.

@@ -12,7 +12,7 @@ accent:
   dark: "#8ACEFF"
 icon: /apps/photopocket/icon.svg
 package: com.photopocket
-version: 0.1.0
+version: 0.2.0
 minAndroid: "8.0"
 playUrl: null
 testUrl: null
@@ -25,19 +25,19 @@ features:
     body: Scroll tens of thousands of photos, RAW files, videos, burst stacks and animated GIFs with date scrubbing and pinch-to-scale columns.
   - icon: sliders
     title: Non-destructive edits & crop
-    body: Tune 11 light and colour controls, apply film presets, drag free or aspect-locked crops, and export clean JPEG or WebP copies without altering originals.
+    body: Tune 11 light and colour controls, apply presets, crop, rotate and straighten, or paint over parts of a photo to hide them. Export clean JPEG or WebP copies without altering originals.
   - icon: shield
-    title: EXIF Privacy Share
-    body: Strip GPS coordinates, camera serials and exact timestamps losslessly before sending a photo, with a quick option for approximate dates.
+    title: Private sharing
+    body: Strip GPS coordinates, camera serials and exact timestamps before sending a photo, and cover private details such as card or ID numbers found in it.
   - icon: lock
     title: Encrypted Vault & App Lock
     body: Move private shots into AES-256-GCM storage decoded strictly in memory with zero disk cache leaks, backed by optional PIN or biometric lock.
   - icon: search
-    title: Offline search & cleanup
-    body: Search across offline city names, recognised page text, cameras and scenes indexed on your phone, and review duplicates, bursts and blurry shots.
+    title: Search, smart albums & cleanup
+    body: Search by city, text on the page, camera and scene, all indexed on your phone, and save a search as an album that keeps itself up to date. Review duplicates, bursts and blurry shots.
   - icon: ai
     title: Optional AI, offline or with your own key
-    body: Describe a photo, ask about it or search in plain words. Run it in AIPocket on the same phone or with your own OpenAI key. Off until you choose, and you see the EXIF-free resized preview before a photo is used.
+    body: Describe a photo, ask about it or search in plain words. Run it in AIPocket on the same phone or with your own OpenAI or Gemini key. Off until you choose, and you see the EXIF-free resized preview before a photo is used.
 screenshots:
   - src: /apps/photopocket/screens/timeline.webp
     alt: PhotoPocket Timeline grid grouping photos by date with fast scroll and column scaling
@@ -51,7 +51,7 @@ privacy:
   account: false
   ads: false
   internet: true
-  storage: On this phone, unless you use AI with your own OpenAI key
+  storage: On this phone, unless you use AI with your own OpenAI or Gemini key
   export: Clean JPEG or WebP copies, EXIF-scrubbed shares, or encrypted .photopocket backups
 privacyPolicy: ./photopocket/privacy.md
 released: null
@@ -63,7 +63,7 @@ faqs:
   - q: How does Privacy Share remove metadata?
     a: Before handing a photo to Android's share sheet, EXIF scrubbing removes GPS location, device identifiers and camera tags losslessly for JPEGs—or bakes clean pixels for edited copies.
   - q: Why does it have the internet permission?
-    a: Only to reach OpenAI, if you add your own API key in Settings for the optional AI actions. The same actions can run in AIPocket on the same phone instead, with no key and nothing uploaded. PhotoPocket has no ads, no analytics and no SouMoster server.
+    a: Only to reach OpenAI or Google Gemini, if you add your own API key in Settings for the optional AI actions. The same actions can run in AIPocket on the same phone instead, with no key and nothing uploaded. PhotoPocket has no ads, no analytics and no SouMoster server.
   - q: Can I back up my albums, edit recipes and Vault?
     a: Yes. You can export an AES-256-GCM encrypted `.photopocket` archive holding metadata, tags, EditRecipes and preferences—plus your Private Vault or chosen albums if you include them.
 ---

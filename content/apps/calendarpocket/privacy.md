@@ -1,12 +1,12 @@
 ---
-updated: "2026-12-27"
+updated: "2026-12-29"
 ---
 
 CalendarPocket is an Android app by SouMoster for calendars, reminders, birthdays and festivals. This is the privacy policy for the app. The website has its own policy.
 
 ## What stays on the phone
 
-Your private events, birthdays, reminders, choices about holidays and festivals, and settings are stored on your device. SouMoster does not offer an account, and the app does not show ads, use analytics or send crash reports. SouMoster never receives your data. If you use the AI features below with your own OpenAI key, what each one says it uses goes to OpenAI.
+Your private events, birthdays, reminders, choices about holidays and festivals, and settings are stored on your device. SouMoster does not offer an account, and the app does not show ads, use analytics or send crash reports. SouMoster never receives your data. If you use the AI features below with your own OpenAI or Gemini key, what each one says it uses goes to the service you chose.
 
 When app lock is on, the database of private events is encrypted with a key kept by the Android Keystore, and widgets and notifications show no titles.
 
@@ -32,7 +32,7 @@ When you share text or a calendar file with CalendarPocket, it is read on the ph
 
 ## AI features
 
-AI features are optional and stay off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key.
+AI features are optional and stay off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI or Google Gemini with your own API key.
 
 Nothing happens automatically or in the background. When you tap an AI action, this is what it uses:
 
@@ -43,7 +43,7 @@ Nothing happens automatically or in the background. When you tap an AI action, t
 Where that goes depends on your choice:
 
 - **With AIPocket:** this is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy).
-- **With OpenAI:** this goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. The app asks you to agree the first time. Your key is encrypted on the phone, is sent only to OpenAI, and is left out of Android backups and device-to-device transfer. Usage is billed to your OpenAI account.
+- **With OpenAI or Google Gemini:** this goes directly from your phone to the service you chose over an encrypted connection, and OpenAI or Google handles it under its own terms and privacy policy. The app asks you to agree the first time. Your key is encrypted on the phone, is sent only to the service it belongs to, and is left out of Android backups and device-to-device transfer. Usage is billed to your account with that service. If your Gemini key is a free one, Google may use what you send to improve its products, and people may review it.
 
 SouMoster never receives your key or the text. To stop, set AI to Off in Settings. You can remove a saved key there too.
 
@@ -53,7 +53,7 @@ Apart from the AI features above, your data leaves CalendarPocket only when you 
 
 ## Backups and deleting your data
 
-The backup in Settings is a file you choose where to keep, which you can protect with a password. Your events, the database's key and your OpenAI key are left out of Android backups and device-to-device transfer. Settings may move with Android's backup. To remove the app's data, use Android Settings → Apps → CalendarPocket → Storage → Clear storage. Events in your phone calendars are not removed by this. SouMoster holds no CalendarPocket data, so there is nothing to request from us.
+The backup in Settings is a file you choose where to keep, which you can protect with a password. Your events, the database's key and your OpenAI and Gemini keys are left out of Android backups and device-to-device transfer. Settings may move with Android's backup. To remove the app's data, use Android Settings → Apps → CalendarPocket → Storage → Clear storage. Events in your phone calendars are not removed by this. SouMoster holds no CalendarPocket data, so there is nothing to request from us.
 
 ## Contact
 

@@ -12,7 +12,7 @@ accent:
   dark: "#E2B6FF"
 icon: /apps/aipocket/icon.svg
 package: com.aipocket
-version: 0.6.43
+version: 0.6.55
 minAndroid: "10"
 playUrl: null
 testUrl: null
@@ -22,7 +22,7 @@ highlights:
 features:
   - icon: offline
     title: Runs on your phone
-    body: Open models such as Gemma 4 answer on the phone itself, in Airplane Mode too. Choose from nine models, from a 0.3 GB Qwen3 for older phones to Gemma 4 E4B and Phi-4 mini, or add your own, with a fit meter for your phone's memory. AIPocket works best with Gemma. Chat, documents and tools never touch the network, and there is no account. Tap Think to watch a model reason first. Gemma 4 and Qwen3 models think in their own way, and others write short notes before they answer. Answers appear smoothly as they are written, and a long answer carries on when you leave, with a notification when it is ready. Maths in an answer is shown as readable symbols, and you can ask for follow-up questions.
+    body: Open models such as Gemma 4 answer on the phone itself, in Airplane Mode too. Choose from nine models, from a 0.3 GB Qwen3 for older phones to Gemma 4 E4B and Phi-4 mini, or add your own, with a fit meter for your phone's memory. AIPocket works best with Gemma. With a model on your phone, chat, documents and tools never touch the network, and there is no account. If you like, add your own OpenAI or Gemini key and switch a single chat to an online model. Tap Think to watch a model reason first. Gemma 4 and Qwen3 models think in their own way, and others write short notes before they answer. Answers appear smoothly as they are written, and a long answer carries on when you leave, with a notification when it is ready. You can send the next messages while it is still writing. Maths in an answer is shown as readable symbols, and you can ask for follow-up questions.
   - icon: text
     title: Ask about your files
     body: Attach PDFs, text, web pages and photos to a chat. Answers from a PDF point to the page they came from, search by meaning (an optional 165 MB download) finds passages worded differently from your question, and a photo is read by the model or by text recognition on the phone. Save documents to a library to attach them to any chat in one tap, and record a clip to ask about on a model that hears audio. Topic packs save a few Wikipedia articles to the library, to ask about later without a connection.
@@ -37,7 +37,7 @@ features:
     body: Lock the app with a PIN. Incognito chats are never saved and are hidden from screenshots, answers can be read aloud with the phone's own voice, a voice chat lets you talk back and forth, and one password-protected file backs up your chats. A fact about yourself is remembered only if you tap Remember, and you can change or remove it.
   - icon: ai
     title: Offline AI for the other Pocket apps
-    body: NotesPocket, ReadPocket, ScanPocket, FeedPocket, PhotoPocket, CalendarPocket and more can use AIPocket as their AI, so their summaries and answers run on your phone with no key and no connection. Each app has an On this phone option in its AI settings.
+    body: NotesPocket, ReadPocket, ScanPocket, FeedPocket, PhotoPocket, CalendarPocket and more can use AIPocket as their AI, so their summaries and answers run on your phone with no key and no connection. PlayPocket uses it to explain and translate subtitles. Each app has an On this phone option in its AI settings.
 screenshots:
   - src: /apps/aipocket/screens/welcome.webp
     alt: The AIPocket welcome page, an AI that lives in your pocket, runs on this phone, works offline and is yours to lock
@@ -57,9 +57,11 @@ privacyPolicy: ./aipocket/privacy.md
 released: null
 faqs:
   - q: Does AIPocket need an account or the internet?
-    a: No account, no ads and no analytics. The internet is used to download a model you choose, for online search, and for a topic pack or web page you ask to save. Search is on from the start. When a question needs current facts, a short search line goes to the service you picked, Wikipedia unless you change it. Switch off Search automatically to be asked first, or switch online search off so it no longer searches. Chat, files, tools and voice work offline.
+    a: No account, no ads and no analytics. The internet is used to download a model you choose, for online search, and for a topic pack or web page you ask to save. Search is on from the start. When a question needs current facts, a short search line goes to the service you picked, Wikipedia unless you change it. If you add your own OpenAI or Gemini key and choose it for a chat, that chat goes to OpenAI or Google. Switch off Search automatically to be asked first, or switch online search off so it no longer searches. With a model on the phone, chat, files, tools and voice work offline.
   - q: Which models can it run?
     a: Gemma 4 E2B (about 2.6 GB) and E4B (about 3.7 GB), Phi-4 mini (about 3.9 GB), Qwen3.5 4B, Ministral 3 3B, Qwen2.5 1.5B, LFM2.5 1.2B, Qwen3.5 0.8B and Qwen3 0.6B (about 0.3 GB), all from Hugging Face, or any compatible .litertlm file you add from a link or from your phone. A model is a download you start yourself, and one with its own licence, such as LFM2.5, asks you to accept it first. AIPocket works best with Gemma; other models can give shorter or less reliable answers.
+  - q: Can I use OpenAI or Gemini?
+    a: Yes, with your own key, and only in a chat you switch to it. That chat's messages, your About you and remembered facts, attached photos and passages from attached files are then sent to OpenAI or Google. Other chats stay on the phone, the app never switches by itself, and incognito chats cannot use an online model. With free Gemini use, Google may use and read what it receives.
   - q: How much memory does my phone need?
     a: It depends on the model, from about 1.8 GB for Qwen3 0.6B and 4.5 GB for Gemma 4 E2B up to about 6.5 GB for Gemma 4 E4B. The Models tab shows how well each one fits your phone before you download it.
   - q: Can an answer be wrong?
@@ -70,7 +72,7 @@ faqs:
     a: Nobody can reset it. There is no account to recover it from, so the way back is clearing the app's data, which removes your chats unless you have a backup file.
 ---
 
-AIPocket brings an AI assistant to the Pocket family without sending your questions anywhere. Open language models run on the phone, so you can ask, summarise, translate and rewrite on a train, in Airplane Mode or on a spare phone with no account at all.
+AIPocket brings an AI assistant to the Pocket family that answers without sending your questions anywhere. Open language models run on the phone, so you can ask, summarise, translate and rewrite on a train, in Airplane Mode or on a spare phone with no account at all.
 
 Attach a PDF or a photo and ask about it, select text in another app and choose Ask AIPocket, or hold the voice button and speak. Your chats, files and profile stay on the phone, and a backup is one file you keep.
 

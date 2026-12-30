@@ -13,7 +13,7 @@ accent:
 icon: /apps/browsepocket/icon.svg
 windowsPage: /apps/browsepocket/windows
 package: com.browsepocket
-version: 0.1.0
+version: 0.5.0
 minAndroid: "10"
 playUrl: https://play.google.com/store/apps/details?id=com.browsepocket
 testUrl: null
@@ -23,22 +23,22 @@ highlights:
 features:
   - icon: shield
     title: Blocks ads and trackers
-    body: Built-in blocking from EasyList and EasyPrivacy, cookie banners hidden without accepting them, HTTPS-only mode, third-party cookies off and Global Privacy Control sent. Turn blocking off for one site from the shield.
+    body: Built-in blocking from EasyList and EasyPrivacy, cookie banners hidden without accepting them, HTTPS-only mode, third-party cookies off and Global Privacy Control sent. Turn blocking off for one site from the shield, and see how much was blocked in the Privacy Report.
   - icon: mask
     title: Private tabs that leave nothing
     body: Private tabs get their own cookies and storage, are never written to disk, and are wiped when you close them. Screenshots are blocked, and you can lock them behind your fingerprint or a PIN.
   - icon: tabs
-    title: Tabs that stay tidy
-    body: A grid of tabs you can drag to reorder, swipe to close and gather into coloured groups. Tabs you aren't using sleep to save memory, and a closed tab comes back with one tap.
+    title: Tabs and gestures
+    body: A grid of tabs you can drag to reorder, swipe to close and gather into coloured groups. Swipe the address bar to move between tabs, and pull down to reload. Tabs you aren't using sleep to save memory, and a closed tab comes back with one tap.
   - icon: reader
-    title: Reader view and read aloud
-    body: Strip a page down to its text, with themes and text size you choose, or have it read aloud. Save pages to read offline, or print them as a PDF.
+    title: Read, listen and translate
+    body: Strip a page down to its text, with themes and text size you choose, or have it read aloud. Translate a page on the phone, save it to read offline, or print it as a PDF.
   - icon: bookmark
     title: Bookmarks, history and backups
     body: Bookmarks, a searchable history, a reading list and downloads. Import or export bookmarks as HTML, or back everything up to a file you keep, encrypted with a password if you like.
   - icon: ai
     title: Optional AI, offline or with your own key
-    body: Summarise a page, ask a question about it, or explain the text you selected. Run it in AIPocket on the same phone or with your own OpenAI key. Off until you choose, and never offered in private tabs.
+    body: Summarise a page, ask a question about it, or explain the text you selected. Run it in AIPocket on the same phone or with your own OpenAI or Gemini key. Off until you choose, and never offered in private tabs.
 screenshots:
   - src: /apps/browsepocket/screens/home.webp
     alt: BrowsePocket new tab page with the address bar and pinned sites
@@ -68,12 +68,16 @@ faqs:
   - q: Does hiding cookie banners accept cookies?
     a: No. BrowsePocket hides the pop-up and clicks nothing, so the site never gets your consent. Third-party cookies are blocked either way.
   - q: Does BrowsePocket use AI?
-    a: Only if you turn it on in Settings. Choose AIPocket, which runs on the same phone and needs no key, or add your own OpenAI key. Summarise and Ask use the page's text and title, plus your question. Explain uses the text you selected and the page's title. AI is never offered in private tabs and never runs in the background. With AIPocket the text stays on your phone. With a key it goes to OpenAI. SouMoster does not receive the key or the text.
+    a: Only if you turn it on in Settings. Choose AIPocket, which runs on the same phone and needs no key, or add your own OpenAI or Gemini key. Summarise and Ask use the page's text and title, plus your question. Explain uses the text you selected and the page's title. AI is never offered in private tabs and never runs in the background. With AIPocket the text stays on your phone. With a key it goes to the service you chose, OpenAI or Google. SouMoster does not receive the key or the text.
+  - q: Does page translation send the page anywhere?
+    a: No. The page is translated on your phone. The first time you use a language, the app downloads its language pack from Google.
   - q: Can I make it my default browser?
     a: Yes. BrowsePocket offers this when you first open it, or you can choose it later in Android's default apps settings. Links from other apps then open in a new tab.
 ---
 
 BrowsePocket is a web browser built for privacy. It blocks ads and trackers from the first page, hides cookie banners without accepting them, and keeps everything you do on your phone. It's the window to the web for the Pocket family.
+
+The home page can show a background you choose, a Privacy Report and a small game, which also appears when you are offline.
 
 There is no account and there are no ads, and a site only gets your camera, microphone or location if it asks and you allow it. Send a page to NotesPocket, open a downloaded PDF in ReadPocket, or start a search from the home-screen widget.
 

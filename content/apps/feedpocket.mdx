@@ -12,7 +12,7 @@ accent:
   dark: "#FFB4AB"
 icon: /apps/feedpocket/icon.svg
 package: com.feedpocket
-version: 0.6.0
+version: 0.8.0
 minAndroid: "8.0"
 playUrl: null
 testUrl: null
@@ -28,7 +28,7 @@ features:
     body: Full articles open without scripts, ads or tracking tags. Choose Day, Sepia, Night or OLED, a serif, sans or mono typeface, and the text size, spacing and margins you like.
   - icon: bookmark
     title: Read later, offline
-    body: Save any link to read later, download whole articles with their images for the train, and play podcast episodes and video in PlayPocket.
+    body: Save any link to read later, download whole articles with their images for the train, and download podcast episodes and PDF attachments. Play episodes and video in PlayPocket.
   - icon: audio
     title: Listen and highlight
     body: Read Aloud speaks an article with the phone's own voice, in the background too. Highlight passages, add margin notes and send them to NotesPocket.
@@ -51,7 +51,7 @@ privacy:
   account: false
   ads: false
   internet: true
-  storage: On this phone, unless you use AI with your own OpenAI key
+  storage: On this phone, unless you use AI with your own OpenAI or Gemini key
   export: OPML subscription lists, password-protected .feedpocket backups, or highlights as Markdown
 privacyPolicy: ./feedpocket/privacy.md
 released: null
@@ -63,7 +63,7 @@ faqs:
   - q: Does it work offline?
     a: Stories already synced stay readable offline. Download an article to keep its full text and images, and Read Aloud uses the phone's own voice, so neither needs a connection.
   - q: What does the AI do, and is it on?
-    a: It is off until you turn it on in Settings. Choose AIPocket, which runs on the same phone and needs no key, or add your own OpenAI key. Then you can ask for a summary of an article, ask a question about it, get a digest of headlines you confirm first, or draft a mute rule. With AIPocket the text stays on your phone. With a key it goes from your phone to OpenAI. SouMoster does not receive the key or the text.
+    a: It is off until you turn it on in Settings. Choose AIPocket, which runs on the same phone and needs no key, or add your own OpenAI or Gemini key. Then you can ask for a summary of an article, ask a question about it, get a digest of headlines you confirm first, or draft a mute rule. With AIPocket the text stays on your phone. With a key it goes from your phone to the service you chose, OpenAI or Google. SouMoster does not receive the key or the text.
   - q: What if I forget my PIN?
     a: Nobody can reset it. There is no account to recover it from, so the way back is clearing the app's data, which removes your feeds unless you have a backup file or an OPML export.
 ---

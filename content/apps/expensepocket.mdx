@@ -12,7 +12,7 @@ accent:
   dark: "#2FB67C"
 icon: /apps/expensepocket/icon.svg
 package: com.soumo.expensetracker
-version: "1.2"
+version: "1.8"
 minAndroid: "8.0"
 playUrl: https://play.google.com/store/apps/details?id=com.soumo.expensetracker
 testUrl: null
@@ -22,16 +22,16 @@ highlights:
 features:
   - icon: wallet
     title: Ledger
-    body: Record income, expenses and investments in a library on this phone.
+    body: Record income, expenses and investments on this phone, with how each was paid or received. A short line such as Tea 40 fills an entry, and amounts stay hidden until you reveal them.
   - icon: sliders
-    title: Budgets
-    body: Set a limit for a category and see when the month is getting close.
+    title: Budgets, reports and forecast
+    body: Set a limit for a category and see when the month is getting close. Download a month's report as a PDF or Excel file, and see a forecast from your own history.
   - icon: bell
     title: Bill reminders
     body: A due date is a notification on the phone. It does not need an account.
   - icon: chart
-    title: Wealth
-    body: Keep a month's assets and liabilities next to the ledger.
+    title: Wealth and insights
+    body: Keep a month's assets and liabilities next to the ledger, and see unusual spending and how the month compares. Optional AI, in AIPocket or with your own OpenAI or Gemini key, can write the month up.
   - icon: sms
     title: Bank messages
     body: If you turn it on, a bank SMS can become a suggestion. The lock-screen notice hides the amount and the name.
@@ -51,8 +51,8 @@ privacy:
   account: false
   ads: false
   internet: true
-  storage: On this phone, unless you add your own database or use AI with your own OpenAI key
-  export: A database file you share from the phone
+  storage: On this phone, unless you add your own database or use AI with your own OpenAI or Gemini key
+  export: A monthly PDF or Excel report, or a database file you share from the phone
 privacyPolicy: ./expensepocket/privacy.md
 released: null
 faqs:
@@ -63,11 +63,11 @@ faqs:
   - q: Where does sync go?
     a: To the database in the Neon connection string you paste. Sync runs when the app opens and after you leave it with a change. The string stays in the app's private settings and is left out of Android cloud backup.
   - q: Does the assistant see my ledger?
-    a: Only if you turn AI on in Settings. Choose AIPocket, which runs on the same phone and needs no key, or add your own OpenAI key. AI can fill an entry from a sentence, write notes on the month when you open Insights, and answer in Ask your data. It works from totals by month and category, never from the notes on your entries or your bank messages. With AIPocket those numbers stay on your phone. With a key they go to OpenAI. SouMoster does not receive the key or the numbers.
+    a: Only if you turn AI on in Settings. Choose AIPocket, which runs on the same phone and needs no key, or add your own OpenAI or Gemini key. AI can fill an entry from a sentence, write notes on the month when you open Insights, and answer in Ask your data. It works from totals by month and category, never from the notes on your entries or your bank messages. With AIPocket those numbers stay on your phone. With a key they go to the service you chose, OpenAI or Google. SouMoster does not receive the key or the numbers.
 ---
 
 ExpensePocket is a personal ledger and wealth tracker. Income, expenses, investments, budgets, bill reminders and a month's assets stay on the phone.
 
-There is no SouMoster account and there are no ads. A short line such as "Tea 40" is read on the phone. If you paste a Neon connection string, the ledger can sync to that database. You can also ask questions about your numbers, either in AIPocket on the same phone or with your own OpenAI key. Both stay off until you set them up.
+There is no SouMoster account and there are no ads. A short line such as "Tea 40" is read on the phone. If you paste a Neon connection string, the ledger can sync to that database. You can also ask questions about your numbers, either in AIPocket on the same phone or with your own OpenAI or Gemini key. Both stay off until you set them up.
 
 The app is still in development, so there is no Play button on this page yet.

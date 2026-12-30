@@ -12,7 +12,7 @@ accent:
   dark: "#FFB59B"
 icon: /apps/playpocket/icon.svg
 package: com.playpocket
-version: 1.0.0
+version: 1.1.0
 minAndroid: "10"
 playUrl: https://play.google.com/store/apps/details?id=com.playpocket
 testUrl: null
@@ -27,17 +27,17 @@ features:
     title: Background audio
     body: Playback can continue with the screen off. Nothing is streamed from SouMoster.
   - icon: playlist
-    title: Playlists and favourites
-    body: Lists and favourites stay on this phone, next to the files they point at.
+    title: Playlists, bookmarks and backup
+    body: Keep playlists, favourites and timestamp bookmarks on this phone, and save them to a backup file, with a password if you like. Lock the app with your fingerprint or a PIN.
   - icon: captions
     title: Subtitles
-    body: Read subtitles that travel with the video, without an account.
+    body: Load SRT or WebVTT subtitles, adjust their size, colour and timing, and pick up files that travel with a video.
   - icon: sliders
-    title: Equaliser
-    body: Shape the player's own audio. The setting does not leave the device.
+    title: Optional offline AI
+    body: With AIPocket on the same phone, ask about a paused frame, explain or translate subtitles, summarise a transcript and search your library in plain words. Nothing leaves the phone.
   - icon: offline
     title: Offline on purpose
-    body: The app removes the internet permission a library might otherwise add.
+    body: The app removes the internet permission a library might otherwise add. Picture-in-picture, A-B repeat, a sleep timer and an equaliser all work without it.
 screenshots:
   - src: /apps/playpocket/screens/home.webp
     alt: PlayPocket home screen with video and music folders and items to continue watching
@@ -52,7 +52,7 @@ privacy:
   ads: false
   internet: false
   storage: On this phone only
-  export: Playlists stay on this phone
+  export: A backup file you save, with an optional password
 privacyPolicy: ./playpocket/privacy.md
 released: null
 faqs:
@@ -60,11 +60,13 @@ faqs:
     a: No. It plays video and music files on the phone. The app removes the internet permission.
   - q: What does it ask to read?
     a: The videos and audio you allow, including the option on newer Android versions to grant only selected videos.
+  - q: Does PlayPocket use AI?
+    a: Only through AIPocket on the same phone, and only when you use one of its AI actions. PlayPocket still has no internet permission, and there is no OpenAI or Gemini option.
   - q: Does playback stop when the screen locks?
     a: Background audio keeps playing. That audio is the file on the phone, not a stream.
 ---
 
-PlayPocket is a folder-first player for the videos and music already on the phone. Playlists, favourites, subtitles and the equaliser stay with those files.
+PlayPocket is a folder-first player for the videos and music already on the phone. Playlists, favourites, bookmarks, subtitles and the equaliser stay with those files. With AIPocket installed, it can also explain subtitles and find things in your library, offline.
 
 It is built to work offline. There is no account and there are no ads. The internet permission is stripped out so a library cannot quietly add one.
 

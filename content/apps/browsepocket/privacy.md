@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-27"
+updated: "2026-12-30"
 ---
 
 BrowsePocket is an Android web browser by SouMoster. This is the privacy policy for the app. The website has its own policy.
@@ -26,6 +26,10 @@ What you search for goes to the search engine you chose, DuckDuckGo unless you p
 
 Ads, trackers and cookie banners are blocked using EasyList and EasyPrivacy, which come with the app. Once a week, on Wi-Fi, BrowsePocket downloads the latest lists from easylist.to. The request carries nothing about you, though like any web request it shows the server your device's IP address. Cookie banners are hidden and never clicked, so no consent is given for you.
 
+## Page translation
+
+Pages are translated on your phone with Google's ML Kit, and their text is not sent for translation. The first time you use a language, the app downloads its language pack from Google. Google says ML Kit may also send it diagnostic and usage information, such as device details and performance measurements.
+
 ## Private tabs
 
 Private tabs use their own cookies, site storage and cache, separate from your normal tabs. Their pages are not added to history, and nothing about them is written to the app's storage. Everything they held is deleted when the last private tab closes, or the next time the app starts if it was closed unexpectedly. Screenshots and the recent-apps preview are blocked while a private tab is on screen.
@@ -44,12 +48,12 @@ Files you download are saved to Downloads/BrowsePocket on your phone. If ReadPoc
 
 ## AI features
 
-AI features are optional and stay off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI with your own API key.
+AI features are optional and stay off until you turn them on in Settings. You choose where they run: in AIPocket on the same phone, or at OpenAI or Google Gemini with your own API key.
 
 When you tap Summarise page or Ask about this page, the text of that page and its title are used, along with your question. Very long pages are cut to their first part. When you tap Explain on selected text, that text and the page's title are used. AI is never offered in private tabs, and nothing happens automatically or in the background.
 
 - **With AIPocket:** this is passed to the AIPocket app on the same phone, and a model there answers offline. It is not uploaded. You need AIPocket installed with a model downloaded, and it has [its own privacy policy](/apps/aipocket/privacy).
-- **With OpenAI:** this goes directly from your phone to OpenAI over an encrypted connection, and OpenAI handles it under its own terms and privacy policy. The app asks you to agree the first time. Your key is encrypted on the phone, is sent only to OpenAI, and is left out of Android backups and device-to-device transfer. Usage is billed to your OpenAI account.
+- **With OpenAI or Google Gemini:** this goes directly from your phone to the service you chose over an encrypted connection, and OpenAI or Google handles it under its own terms and privacy policy. The app asks you to agree the first time. Your key is encrypted on the phone, is sent only to the service it belongs to, and is left out of Android backups and device-to-device transfer. Usage is billed to your account with that service. If your Gemini key is a free one, Google may use what you send to improve its products, and people may review it.
 
 SouMoster never receives your key or the text. To stop, set AI to Off in Settings. You can remove a saved key there too.
 

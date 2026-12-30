@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-28"
+updated: "2026-12-29"
 ---
 
 BrowsePocket for Windows is a desktop web browser by SouMoster. This is the privacy policy for the app, as of version 0.9.13. BrowsePocket for Android and this website have their own policies.
@@ -51,7 +51,7 @@ These requests carry no cookies, but each service sees your IP address and that 
 
 ## AI features
 
-AI features are optional and off until you add your own OpenAI API key. The key is encrypted on your PC with Windows data protection and is sent only to OpenAI, including when you test it. **Summarise** and **Ask** send the page's text and title, plus your question; very long pages are cut to their first part. **Explain** sends the text you selected and the page's title. Nothing is sent automatically. OpenAI handles it under its own terms and privacy policy, and usage is billed to your OpenAI account. SouMoster never receives your key or the text. To stop, remove the key in Settings.
+AI features are optional and off until you add your own OpenAI or Google Gemini API key. Each key is encrypted on your PC with Windows data protection and is sent only to the service it belongs to, including when you test it. **Summarise** and **Ask** send the page's text and title, plus your question; very long pages are cut to their first part. **Explain** sends the text you selected and the page's title. Nothing is sent automatically. OpenAI or Google, whichever you chose, handles it under its own terms and privacy policy, and usage is billed to your account with that service. If your Gemini key is a free one, Google may use what you send to improve its products, and people may review it. SouMoster never receives your key or the text. To stop, remove the key in Settings.
 
 ## Secure DNS and proxy
 
