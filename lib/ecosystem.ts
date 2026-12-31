@@ -111,6 +111,7 @@ export const POCKET_ROLES: Record<string, string> = {
   scanpocket: "Gets paper into the phone, as a PDF, a picture or text the other apps can use.",
   voicepocket: "Gets speech into the phone, as text you can search, summarise and pass on.",
   healthpocket: "The home for health papers. Scans, PDFs and photos arrive sealed in a vault, and visits go out as events and notes.",
+  passpocket: "Stands on its own. Your passwords stay in its vault: it has no internet access, shares nothing with the other apps and fills sign-ins through Android autofill.",
   photopocket: "Your gallery, and a way in for whatever you photographed: text, tickets and videos.",
   filepocket: "The shelf underneath. It finds any file and opens it in the app made for it.",
   playpocket: "The player for the rest. Episodes, recordings, clips and files from other apps play here.",
@@ -251,6 +252,6 @@ export const ECOSYSTEM_FAQS = [
   },
   {
     q: "Which apps never use AI?",
-    a: "CardsPocket. It holds your cards, has no internet access and does not talk to AIPocket.",
+    a: "CardsPocket and PassPocket. They hold your cards and passwords, have no internet access and do not talk to AIPocket.",
   },
 ];

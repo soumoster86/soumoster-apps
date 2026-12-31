@@ -1,0 +1,69 @@
+---
+slug: passpocket
+name: PassPocket
+tagline: An offline password manager with two-factor codes
+job: Keep your passwords to yourself
+category: Security
+status: in-development
+order: 16
+spotlight: true
+accent:
+  light: "#1F3A5F"
+  dark: "#ACC9EF"
+icon: /apps/passpocket/icon.svg
+package: com.passpocket
+version: 0.6.0
+minAndroid: "8.0"
+playUrl: null
+testUrl: null
+highlights:
+  - Encrypted vault
+  - No internet access
+features:
+  - icon: lock
+    title: One vault, locked
+    body: Logins and secure notes are encrypted on the phone. A master password of at least 12 characters opens them, with fingerprint unlock if you like and a recovery code in case you forget it. The vault locks itself, and screenshots are blocked.
+  - icon: quick
+    title: Fills and saves
+    body: Turn on Android autofill and pick a login where you sign in, then save a new or changed password. Websites are matched by domain and apps by their signature, and you are asked before filling anywhere unfamiliar.
+  - icon: sliders
+    title: Passwords worth having
+    body: Generate random passwords or passphrases of everyday words, with the length and kinds of character you choose. Earlier passwords are kept in case a change does not take.
+  - icon: qr
+    title: Two-factor codes
+    body: Scan a QR code or type the key, and the six-digit code is beside its login and in the Codes tab. No second app is needed.
+  - icon: checklist
+    title: Health check and import
+    body: See which passwords are weak, reused or unchanged for a year. Bring in a CSV export from Chrome, Firefox, Bitwarden or another app, check it first, then delete the file.
+  - icon: backup
+    title: Backups you keep
+    body: Save everything to one encrypted file, or let a weekly copy go to a folder you choose. Restore on a new phone by adding to the vault there or replacing it.
+screenshots: []
+privacy:
+  account: false
+  ads: false
+  internet: false
+  storage: Encrypted on this phone
+  export: An encrypted backup file
+privacyPolicy: ./passpocket/privacy.md
+released: null
+faqs:
+  - q: Does PassPocket need an account or the internet?
+    a: No. There is no account, no ads and no analytics, and the app does not have permission to use the internet. Your passwords never reach SouMoster or anyone else through it.
+  - q: What if I forget my master password?
+    a: Your recovery code opens the vault on the phone, and you then choose a new password. Without the password or the code, nobody can open it.
+  - q: How does autofill avoid fake sites?
+    a: A login is offered for the website it was saved for, matched by domain, and only in browsers PassPocket recognises, which are Chrome, Firefox, Edge, Samsung Internet and Brave. Filling a different site, or a page that is not secure, asks you first.
+  - q: How do my passwords get to another phone?
+    a: Make a backup file, copy it to the other phone and restore it with the password or recovery code in use when it was made. There is no automatic sync, because the app cannot go online.
+  - q: Why does it ask for the camera?
+    a: Only to scan a two-factor QR code. You can type the key instead. No picture is saved.
+  - q: Can I move in from another password manager?
+    a: Yes, with a CSV export. You see the entries before anything is saved, and duplicates are marked. A CSV file holds passwords in plain text, so delete it afterwards.
+---
+
+PassPocket keeps your logins, secure notes and two-factor codes in an encrypted vault on your phone, fills them in when you sign in, and tells you which passwords to change.
+
+There is no account and there are no ads, and the app has no permission to use the internet. The other side of that is that nobody can reset your master password, and moving to a new phone takes a backup file.
+
+The app is still in development, so there is no Play button on this page yet.

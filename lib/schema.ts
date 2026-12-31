@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { FEATURE_ICONS } from "@/lib/icons";
 
-export const CATEGORY_VALUES = ["Documents", "Media", "Notes", "Money", "Files", "Tools", "Web", "Calendar", "Cards", "AI", "News", "Voice", "Health"] as const;
+export const CATEGORY_VALUES = ["Documents", "Media", "Notes", "Money", "Files", "Tools", "Web", "Calendar", "Cards", "AI", "News", "Voice", "Health", "Security"] as const;
 export const STATUS_VALUES = ["live", "closed-test", "in-development", "coming-soon"] as const;
 
 const accentSchema = z.object({

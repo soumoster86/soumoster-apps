@@ -24,6 +24,7 @@ const RING = [
   "scanpocket",
   "cardspocket",
   "healthpocket",
+  "passpocket",
   "photopocket",
   "toolspocket",
   "expensepocket",
