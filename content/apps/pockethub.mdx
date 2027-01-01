@@ -12,7 +12,7 @@ accent:
   dark: "#B4BCFF"
 icon: /apps/pockethub/icon.svg
 package: com.soumoster.pockethub
-version: 0.1.0
+version: 1.0.0
 minAndroid: "8.0"
 playUrl: null
 testUrl: null
@@ -22,19 +22,19 @@ highlights:
 features:
   - icon: quick
     title: Launch and hand over
-    body: See which Pocket apps are installed, search and pin them, jump to quick actions such as scanning or a new note, and share a file or text straight to the Pocket that suits it. A widget and a Quick Settings tile show your backup state.
+    body: See which Pocket apps are installed, search and pin them, jump to quick actions such as scanning or a new note, and share a file or text straight to the Pocket that suits it. Workflows walk you through jobs such as logging a receipt, and commands find an action from a few words, with help from AIPocket on the phone if you ask. A widget and a Quick Settings tile show your backup state.
   - icon: backup
-    title: Back Up All
-    body: Connected apps write their own encrypted backups into your folder, one at a time, once you have saved a backup password in each. PassPocket, CardsPocket and ToolsPocket are backed up from inside the app.
+    title: Back up ready apps
+    body: Connected apps write their own encrypted backups into your folder, by hand or on a daily or weekly schedule, once you have saved a backup password in each. Sensitive apps need your separate approval and are left out of scheduled runs. PassPocket, CardsPocket and ToolsPocket are backed up from inside the app.
   - icon: checklist
     title: A vault that keeps watch
     body: Point it at your backup folder to see how old each backup is, verify it, spot storage use and delete old copies when you confirm. A daily reminder is there if you want it.
   - icon: drive
     title: One snapshot for a new phone
-    body: Bundle your backups into a single .pockethub file, encrypted with a passphrase. On the new phone, verify it, take out the apps you want and import each one, ticking them off as you go.
+    body: Bundle your backups into a single .pockethub file, encrypted with a passphrase. On the new phone, verify it, take out the apps you want and import each one. The checklist shows missing apps and version differences, and survives a restart.
   - icon: shield
     title: Check the family
-    body: An audit shows whether the installed apps are signed with the same key, which Android version each one targets, and a searchable log you can export as CSV.
+    body: An audit shows signing keys and target Android versions, with a searchable log you can export as CSV. A privacy dashboard shows each app's connection, app lock, backup status and permissions.
   - icon: lock
     title: Locked and offline
     body: Add a PIN or fingerprint lock, with screenshots blocked while it is on. PocketHub has no internet permission and does not open your notes, passwords, cards or health records.
@@ -53,7 +53,7 @@ faqs:
   - q: Can PocketHub read my notes, passwords or health records?
     a: No. Each app writes its own backup. PocketHub reads the file's name, size, opening bytes and checksum, and bundles the files as they are, without decrypting them.
   - q: Why does an app say to set a backup password first?
-    a: A connected app backs up by itself only after you save a backup password inside it. PocketHub never sees that password.
+    a: A connected app backs up from PocketHub only after you save a backup password inside it. PocketHub never sees that password.
   - q: What if I forget a snapshot passphrase?
     a: The encrypted snapshot cannot be opened. The passphrase is never stored, so nobody can reset it.
   - q: Why do all the apps need to be signed with the same key?

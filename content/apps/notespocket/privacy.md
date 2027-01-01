@@ -37,6 +37,8 @@ PocketHub is a separate Pocket app with [its own privacy policy](/apps/pockethub
 
 To let PocketHub start backups, you save a backup password in NotesPocket. This is off until you do. The password is kept on the phone, encrypted with a key held by the Android Keystore, and is never given to PocketHub. You can turn it off in the same place. A backup started this way holds the same notes data as a backup you make yourself. It is encrypted with that password and written to the folder you chose in PocketHub. Keep the password, because restoring needs it.
 
+When you tap to do so in PocketHub, it can also set your display name or theme in NotesPocket, and ask NotesPocket to check with the saved password that it can read one of its backups. The check changes nothing in your data.
+
 ## Contact
 
 Questions about this policy: [soumoster@gmail.com](mailto:soumoster@gmail.com).
