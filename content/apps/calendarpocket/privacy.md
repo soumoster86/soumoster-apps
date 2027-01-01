@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-29"
+updated: "2027-01-01"
 ---
 
 CalendarPocket is an Android app by SouMoster for calendars, reminders, birthdays and festivals. This is the privacy policy for the app. The website has its own policy.
@@ -54,6 +54,12 @@ Apart from the AI features above, your data leaves CalendarPocket only when you 
 ## Backups and deleting your data
 
 The backup in Settings is a file you choose where to keep, which you can protect with a password. Your events, the database's key and your OpenAI and Gemini keys are left out of Android backups and device-to-device transfer. Settings may move with Android's backup. To remove the app's data, use Android Settings → Apps → CalendarPocket → Storage → Clear storage. Events in your phone calendars are not removed by this. SouMoster holds no CalendarPocket data, so there is nothing to request from us.
+
+## PocketHub
+
+PocketHub is a separate Pocket app with [its own privacy policy](/apps/pockethub/privacy). CalendarPocket answers it only when both are signed with the same key. PocketHub can ask which version of CalendarPocket is installed, whether its app lock is on, whether a backup password is saved and, where the app records it, when the last backup was made.
+
+To let PocketHub start backups, you save a backup password in CalendarPocket. This is off until you do. The password is kept on the phone, encrypted with a key held by the Android Keystore, and is never given to PocketHub. You can turn it off in the same place. A backup started this way holds the same private calendar data as a backup you make yourself. It is encrypted with that password and written to the folder you chose in PocketHub. Keep the password, because restoring needs it.
 
 ## Contact
 

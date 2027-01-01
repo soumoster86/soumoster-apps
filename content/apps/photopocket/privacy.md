@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-29"
+updated: "2027-01-01"
 ---
 
 PhotoPocket is an Android app by SouMoster for browsing photos, RAW images, videos and GIFs, editing non-destructively, scrubbing metadata and locking private files in a vault. This is the privacy policy for the app. The website has its own policy.
@@ -57,6 +57,12 @@ PhotoPocket sets `android:allowBackup="false"` so Android cloud backup does not 
 ## Deleting your data
 
 Uninstalling PhotoPocket or clearing its storage in Android Settings removes the database, search index, preferences and Vault files stored inside the app's private directory. Originals in shared storage, exported copies and manual `.photopocket` backup files stay where you saved them until you delete them. A forgotten Vault or App Lock PIN cannot be recovered because SouMoster holds no account or recovery data.
+
+## PocketHub
+
+PocketHub is a separate Pocket app with [its own privacy policy](/apps/pockethub/privacy). PhotoPocket answers it only when both are signed with the same key. PocketHub can ask which version of PhotoPocket is installed, whether its app lock is on, whether a backup password is saved and, where the app records it, when the last backup was made.
+
+To let PocketHub start backups, you save a backup password in PhotoPocket. This is off until you do. The password is kept on the phone, encrypted with a key held by the Android Keystore, and is never given to PocketHub. You can turn it off in the same place. A backup started this way holds your library details and, if you use it, the Vault, which has to be unlocked. Your ordinary photos and videos are not in it. It is encrypted with that password and written to the folder you chose in PocketHub. Keep the password, because restoring needs it.
 
 ## Contact
 

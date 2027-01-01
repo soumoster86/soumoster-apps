@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-27"
+updated: "2027-01-01"
 ---
 
 VoicePocket is an Android app by SouMoster that records speech and turns it into searchable text on the phone. This is the privacy policy for the app. The website has its own policy.
@@ -27,6 +27,12 @@ Nothing leaves the phone unless you send it. Save to Notes, Add to calendar, Ope
 ## App lock
 
 If you turn app lock on, VoicePocket asks the phone to check your fingerprint, face or screen lock, or asks for a PIN you set in the app. That check stays on the device. While the lock is on, screenshots and the recent apps picture are blocked, and the widget shows no titles.
+
+## PocketHub
+
+PocketHub is a separate Pocket app with [its own privacy policy](/apps/pockethub/privacy). VoicePocket answers it only when both are signed with the same key. PocketHub can ask which version of VoicePocket is installed, whether its app lock is on, whether a backup password is saved and, where the app records it, when the last backup was made.
+
+To let PocketHub start backups, you save a backup password in VoicePocket. This is off until you do. The password is kept on the phone, encrypted with a key held by the Android Keystore, and is never given to PocketHub. You can turn it off in the same place. A backup started this way holds your recordings with their audio, and the rest of what a backup holds. It is encrypted with that password and written to the folder you chose in PocketHub. Keep the password, because restoring needs it.
 
 ## Contact
 

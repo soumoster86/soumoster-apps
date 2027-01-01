@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-30"
+updated: "2027-01-01"
 ---
 
 BrowsePocket is an Android web browser by SouMoster. This is the privacy policy for the app. The website has its own policy.
@@ -66,6 +66,12 @@ Apart from the sites you visit and the AI features above, your data leaves Brows
 Nothing from BrowsePocket goes into Android backups or device-to-device transfer. The backup in Settings is a file you choose where to keep. It holds your bookmarks, reading list, pinned sites, site settings, search engines and preferences, plus your history and offline pages if you include them. Cookies, open tabs and lock settings are never in it. If you set a password, the file is encrypted with AES-256, and the password is never stored. You can also export your bookmarks as an HTML file.
 
 To delete your data, use Settings → Privacy & security to clear history, cookies, cache or tabs, or have them cleared each time the app closes. To remove everything, use Android Settings → Apps → BrowsePocket → Storage → Clear storage. Downloads stay in Downloads/BrowsePocket until you delete them. SouMoster holds no BrowsePocket data, so there is nothing to request from us.
+
+## PocketHub
+
+PocketHub is a separate Pocket app with [its own privacy policy](/apps/pockethub/privacy). BrowsePocket answers it only when both are signed with the same key. PocketHub can ask which version of BrowsePocket is installed, whether its app lock is on, whether a backup password is saved and, where the app records it, when the last backup was made.
+
+To let PocketHub start backups, you save a backup password in BrowsePocket. This is off until you do. The password is kept on the phone, encrypted with a key held by the Android Keystore, and is never given to PocketHub. You can turn it off in the same place. A backup started this way holds your bookmarks, reading list, site settings, preferences and saved offline pages, without your browsing history. It is encrypted with that password and written to the folder you chose in PocketHub. Keep the password, because restoring needs it.
 
 ## Contact
 

@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-30"
+updated: "2027-01-01"
 ---
 
 ExpensePocket is an Android app by SouMoster for a personal ledger and wealth tracker. This is the privacy policy for the app. The website has its own policy.
@@ -45,6 +45,12 @@ You can download a month's report as a PDF or Excel file, which is saved in Down
 ## App lock
 
 If you turn app lock on, ExpensePocket asks the phone to check your fingerprint or PIN. That check stays on the device. While the lock is on, the app also asks Android to keep its contents out of screenshots.
+
+## PocketHub
+
+PocketHub is a separate Pocket app with [its own privacy policy](/apps/pockethub/privacy). ExpensePocket answers it only when both are signed with the same key. PocketHub can ask which version of ExpensePocket is installed, whether its app lock is on, whether a backup password is saved and, where the app records it, when the last backup was made.
+
+To let PocketHub start backups, you save a backup password in ExpensePocket. This is off until you do. The password is kept on the phone, encrypted with a key held by the Android Keystore, and is never given to PocketHub. You can turn it off in the same place. A backup started this way holds a copy of the ledger database. It is encrypted with that password and written to the folder you chose in PocketHub. Keep the password, because restoring needs it.
 
 ## Contact
 

@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-30"
+updated: "2027-01-01"
 ---
 
 ScanPocket is an Android app by SouMoster. It scans documents, reads text on a page, and works with QR codes. This is the privacy policy for the app. The website has its own policy.
@@ -36,6 +36,12 @@ If you turn app lock on, ScanPocket asks the phone to check your fingerprint or 
 ## Sharing
 
 You can send a PDF or image out through the Android share sheet. That share is something you start. Uninstalling the app removes its library from the phone.
+
+## PocketHub
+
+PocketHub is a separate Pocket app with [its own privacy policy](/apps/pockethub/privacy). ScanPocket answers it only when both are signed with the same key. PocketHub can ask which version of ScanPocket is installed, whether its app lock is on, whether a backup password is saved and, where the app records it, when the last backup was made.
+
+To let PocketHub start backups, you save a backup password in ScanPocket. This is off until you do. The password is kept on the phone, encrypted with a key held by the Android Keystore, and is never given to PocketHub. You can turn it off in the same place. A backup started this way holds the same library as a backup you make yourself. It is encrypted with that password and written to the folder you chose in PocketHub. Keep the password, because restoring needs it.
 
 ## Contact
 

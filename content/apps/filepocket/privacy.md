@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-29"
+updated: "2027-01-01"
 ---
 
 FilePocket is an Android app by SouMoster for browsing, opening, moving and cleaning the files on your phone. This is the privacy policy for the app. The website has its own policy.
@@ -42,6 +42,16 @@ If you turn app lock on, FilePocket asks the phone to check your fingerprint, fa
 ## Backups and deleting your data
 
 Your search index, history, trash records, drive passwords and OpenAI and Gemini keys are left out of Android backups and device-to-device transfer. Preferences may move with Android's backup, including the hash of an app PIN if you use one. To remove the app's own data, use Android Settings → Apps → FilePocket → Storage → Clear storage. SouMoster holds no FilePocket data, so there is nothing to request from us.
+
+## Your own backups
+
+In Settings you can also save a backup file yourself. It holds your favourites, network drives and preferences, never your files, drive passwords, app lock, history or trash. It is encrypted with a password you choose and goes only where you save it.
+
+## PocketHub
+
+PocketHub is a separate Pocket app with [its own privacy policy](/apps/pockethub/privacy). FilePocket answers it only when both are signed with the same key. PocketHub can ask which version of FilePocket is installed, whether its app lock is on, whether a backup password is saved and, where the app records it, when the last backup was made.
+
+To let PocketHub start backups, you save a backup password in FilePocket. This is off until you do. The password is kept on the phone, encrypted with a key held by the Android Keystore, and is never given to PocketHub. You can turn it off in the same place. A backup started this way holds your favourites, network drives and preferences, but not your files, drive passwords or app lock. It is encrypted with that password and written to the folder you chose in PocketHub. Keep the password, because restoring needs it.
 
 ## Contact
 

@@ -52,7 +52,7 @@ privacy:
   ads: false
   internet: true
   storage: On this phone, unless you add your own database or use AI with your own OpenAI or Gemini key
-  export: A monthly PDF or Excel report, or a database file you share from the phone
+  export: A monthly PDF or Excel report, a database file you share from the phone, or an encrypted backup through PocketHub
 privacyPolicy: ./expensepocket/privacy.md
 released: null
 faqs:
@@ -64,6 +64,8 @@ faqs:
     a: To the database in the Neon connection string you paste. Sync runs when the app opens and after you leave it with a change. The string stays in the app's private settings and is left out of Android cloud backup.
   - q: Does the assistant see my ledger?
     a: Only if you turn AI on in Settings. Choose AIPocket, which runs on the same phone and needs no key, or add your own OpenAI or Gemini key. AI can fill an entry from a sentence, write notes on the month when you open Insights, and answer in Ask your data. It works from totals by month and category, never from the notes on your entries or your bank messages. With AIPocket those numbers stay on your phone. With a key they go to the service you chose, OpenAI or Google. SouMoster does not receive the key or the numbers.
+  - q: Does ExpensePocket work with PocketHub?
+    a: Yes, if you have both. Save a backup password in ExpensePocket, and PocketHub can ask it to write an encrypted backup into the folder you chose. It is off until you save that password, and ExpensePocket works without PocketHub.
 ---
 
 ExpensePocket is a personal ledger and wealth tracker. Income, expenses, investments, budgets, bill reminders and a month's assets stay on the phone.

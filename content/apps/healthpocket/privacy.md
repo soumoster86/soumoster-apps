@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-29"
+updated: "2027-01-01"
 ---
 
 HealthPocket is an Android app by SouMoster for keeping track of medicines, health readings, symptoms and medical records on the phone. This is the privacy policy for the app. The website has its own policy.
@@ -48,6 +48,12 @@ Android cloud backup is switched off for HealthPocket. You can make a backup fil
 ## Deleting your data
 
 Uninstalling HealthPocket or clearing its storage in Android Settings removes your profiles, medicines, readings, records, settings and saved API key. Files you exported stay where you put them until you delete them.
+
+## PocketHub
+
+PocketHub is a separate Pocket app with [its own privacy policy](/apps/pockethub/privacy). HealthPocket answers it only when both are signed with the same key. PocketHub can ask which version of HealthPocket is installed, whether its app lock is on, whether a backup password is saved and, where the app records it, when the last backup was made.
+
+To let PocketHub start backups, you save a backup password in HealthPocket. This is off until you do. The password is kept on the phone, encrypted with a key held by the Android Keystore, and is never given to PocketHub. You can turn it off in the same place. A backup started this way holds your data and your vault records. It is encrypted with that password and written to the folder you chose in PocketHub. Keep the password, because restoring needs it.
 
 ## Contact
 
