@@ -15,7 +15,29 @@ export interface PocketLink {
   what: string;
 }
 
+/** Apps with the service PocketHub's Back Up All calls. The others are opened to make their backup inside. */
+const BACKS_UP_FOR_HUB = [
+  "aipocket",
+  "browsepocket",
+  "calendarpocket",
+  "expensepocket",
+  "feedpocket",
+  "filepocket",
+  "healthpocket",
+  "notespocket",
+  "photopocket",
+  "playpocket",
+  "readpocket",
+  "scanpocket",
+  "voicepocket",
+];
+const BACKS_UP_INSIDE = ["cardspocket", "passpocket", "toolspocket"];
+
 export const POCKET_LINKS: PocketLink[] = [
+  // PocketHub looking after the others' backups
+  ...BACKS_UP_FOR_HUB.map((to): PocketLink => ({ from: "pockethub", to, via: "button", what: "Open it, or ask it to write its own encrypted backup into your folder." })),
+  ...BACKS_UP_INSIDE.map((to): PocketLink => ({ from: "pockethub", to, via: "button", what: "Open it to make a backup inside the app." })),
+
   // AIPocket as the AI inside the other apps
   { from: "aipocket", to: "feedpocket", via: "ai", what: "Summarises an article, answers questions about it, writes a digest of your headlines and drafts mute rules." },
   { from: "aipocket", to: "notespocket", via: "ai", what: "Summarises or rewrites a note, fixes its spelling, suggests a title or turns it into a checklist." },
@@ -118,6 +140,7 @@ export const POCKET_ROLES: Record<string, string> = {
   toolspocket: "Measures and calculates, then keeps the result as a note instead of a number you forget.",
   expensepocket: "Your ledger. AIPocket explains the month without your totals leaving the phone.",
   cardspocket: "The locked drawer. It takes a card from a scan and has no internet permission at all.",
+  pockethub: "The front door. It opens the others and gathers their backups into one file, without decrypting them and with no internet access.",
 };
 
 export interface JourneyStep {
@@ -206,6 +229,14 @@ export const JOURNEYS: Journey[] = [
     ],
   },
   {
+    title: "Moving to a new phone",
+    gain: "One file to carry instead of a backup from every app.",
+    steps: [
+      { app: "pockethub", text: "Back Up All, then bundle the backups into one encrypted .pockethub snapshot. On the new phone, verify it and save out each app's file." },
+      { app: "notespocket", text: "Import its file here, and do the same in your other apps, ticking each one off." },
+    ],
+  },
+  {
     title: "What this month cost",
     gain: "A plain explanation of your spending, written where the numbers already are.",
     steps: [
@@ -252,6 +283,6 @@ export const ECOSYSTEM_FAQS = [
   },
   {
     q: "Which apps never use AI?",
-    a: "CardsPocket and PassPocket. They hold your cards and passwords, have no internet access and do not talk to AIPocket.",
+    a: "CardsPocket, PassPocket and PocketHub. The first two hold your cards and passwords, and PocketHub only looks after apps and backup files. None has internet access or sends anything to AIPocket.",
   },
 ];

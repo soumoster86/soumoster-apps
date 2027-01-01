@@ -1,0 +1,69 @@
+---
+slug: pockethub
+name: PocketHub
+tagline: One offline home for your Pocket apps and their backups
+job: Back up and open all your Pocket apps
+category: Hub
+status: in-development
+order: 17
+spotlight: true
+accent:
+  light: "#3949AB"
+  dark: "#B4BCFF"
+icon: /apps/pockethub/icon.svg
+package: com.soumoster.pockethub
+version: 0.1.0
+minAndroid: "8.0"
+playUrl: null
+testUrl: null
+highlights:
+  - All your Pockets in one place
+  - No internet access
+features:
+  - icon: quick
+    title: Launch and hand over
+    body: See which Pocket apps are installed, search and pin them, jump to quick actions such as scanning or a new note, and share a file or text straight to the Pocket that suits it. A widget and a Quick Settings tile show your backup state.
+  - icon: backup
+    title: Back Up All
+    body: Connected apps write their own encrypted backups into your folder, one at a time, once you have saved a backup password in each. PassPocket, CardsPocket and ToolsPocket are backed up from inside the app.
+  - icon: checklist
+    title: A vault that keeps watch
+    body: Point it at your backup folder to see how old each backup is, verify it, spot storage use and delete old copies when you confirm. A daily reminder is there if you want it.
+  - icon: drive
+    title: One snapshot for a new phone
+    body: Bundle your backups into a single .pockethub file, encrypted with a passphrase. On the new phone, verify it, take out the apps you want and import each one, ticking them off as you go.
+  - icon: shield
+    title: Check the family
+    body: An audit shows whether the installed apps are signed with the same key, which Android version each one targets, and a searchable log you can export as CSV.
+  - icon: lock
+    title: Locked and offline
+    body: Add a PIN or fingerprint lock, with screenshots blocked while it is on. PocketHub has no internet permission and does not open your notes, passwords, cards or health records.
+screenshots: []
+privacy:
+  account: false
+  ads: false
+  internet: false
+  storage: On this phone, and in the backup folder you choose
+  export: Encrypted .pockethub snapshots and a CSV audit log
+privacyPolicy: ./pockethub/privacy.md
+released: null
+faqs:
+  - q: Do I need PocketHub to use the other apps?
+    a: No. Every Pocket app works on its own, and removing PocketHub does not affect any of them.
+  - q: Can PocketHub read my notes, passwords or health records?
+    a: No. Each app writes its own backup. PocketHub reads the file's name, size, opening bytes and checksum, and bundles the files as they are, without decrypting them.
+  - q: Why does an app say to set a backup password first?
+    a: A connected app backs up by itself only after you save a backup password inside it. PocketHub never sees that password.
+  - q: What if I forget a snapshot passphrase?
+    a: The encrypted snapshot cannot be opened. The passphrase is never stored, so nobody can reset it.
+  - q: Why do all the apps need to be signed with the same key?
+    a: Android lets PocketHub ask an app for a backup only when both carry the same signature. Install them all from the same place.
+  - q: Does it update the apps for me?
+    a: No. PocketHub does not download or install anything.
+---
+
+PocketHub is the front door to the Pocket family. It opens the apps you have installed, keeps an eye on how old their backups are, and gathers them into one file you can carry to a new phone.
+
+It has no account, no ads and no internet permission, and it works with backup files without opening them. Restoring is a step you finish yourself: PocketHub hands you each file, and you import it in its own app.
+
+The app is still in development, so there is no Play button on this page yet.
